@@ -160,9 +160,56 @@
       background: var(--green-light);
       color: var(--green-deep);
     }
+
+    /* === COMPACT HERO OVERRIDES === */
+    .groups-hero {
+      padding-top: 2.25rem;
+      padding-bottom: 2.25rem;
+    }
+    .groups-hero .hero-title {
+      font-size: clamp(1.7rem, 4vw, 2.6rem);
+      line-height: 1.15;
+      margin-bottom: 0.6rem;
+    }
+    .groups-hero .hero-desc {
+      font-size: 1rem;
+      line-height: 1.55;
+      margin-bottom: 1rem;
+      max-width: 62ch;
+    }
+    .groups-hero .hero-badge {
+      margin-bottom: 0.75rem;
+      font-size: 0.8rem;
+    }
+    .groups-hero .hero-actions {
+      gap: 0.6rem;
+      margin-top: 0.5rem;
+    }
+    .groups-hero .hero-actions .btn {
+      padding: 0.65rem 1.25rem;
+      font-size: 0.9rem;
+    }
+    .groups-hero .hero-content {
+      padding: 0;
+    }
+    /* Reduce gap between hero and next section */
+    .groups-hero + .section {
+      padding-top: 2rem;
+    }
+
     @media (max-width: 640px) {
       .groups-grid {
         grid-template-columns: 1fr;
+      }
+      .groups-hero {
+        padding-top: 1.5rem;
+        padding-bottom: 1.5rem;
+      }
+      .groups-hero .hero-title {
+        font-size: clamp(1.45rem, 5.5vw, 1.9rem);
+      }
+      .groups-hero .hero-desc {
+        font-size: 0.92rem;
       }
     }
   </style>
@@ -282,7 +329,7 @@
 <main id="main-content">
 <section class="hero groups-hero" aria-labelledby="page-title"><div class="container"><div class="hero-inner"><div class="hero-content">
 <div class="hero-badge" role="note"><span class="hero-badge-dot"></span>📊 Free online tool</div>
-<h1 class="hero-title" id="page-title">WhatsApp Chat Export <span class="accent">Viewer &amp; Stats Reader</span><br/>Read, search and analyze an exported chat — privately</h1><p class="hero-desc">Export a chat from WhatsApp, drop the .txt file here and get a readable conversation plus statistics. The file is processed in your browser and never leaves your device.</p>
+<h1 class="hero-title" id="page-title">WhatsApp Chat Export <span class="accent">Viewer &amp; Stats Reader</span></h1><p class="hero-desc">Drop an exported .txt chat file and get readable messages, top senders, words, emojis and busiest hours — all processed privately in your browser.</p>
 <div class="hero-actions"><a href="#tool" class="btn btn--primary btn--lg">Open the Tool</a><a href="#how" class="btn btn--outline btn--lg">How It Works</a></div></div></div></div></section>
 <section class="section" id="tool" aria-labelledby="tool-title"><div class="container"><div class="section-header section-header--center" data-reveal><p class="section-label">Use it now</p><h2 class="section-title" id="tool-title">WhatsApp Chat Export (.txt) Viewer &amp; Stats Reader</h2></div><div class="tool-card"><div class="drop" id="drop"><p><b>Drop your exported chat .txt here</b> or choose a file</p>
 <input type="file" id="file" accept=".txt,text/plain" aria-label="Choose exported chat file"><p class="form-hint">Your file is read in your browser and never uploaded.</p></div>

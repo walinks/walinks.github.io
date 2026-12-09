@@ -1,0 +1,36 @@
+# WALinks — Free WhatsApp Link Generator & Tools
+
+> Free, privacy-first WhatsApp tools that run entirely in your browser. Create wa.me click-to-chat links with pre-filled messages, QR codes, bulk generators, chat buttons, text formatters, and browse curated WhatsApp group directories. No sign-up, no data collection, no limits.
+
+Base URL: https://walinks.github.io/
+
+WALinks is an independent collection of free client-side WhatsApp utilities. All tools process data locally in the browser — phone numbers, messages, and chat exports never leave the user’s device. Not affiliated with WhatsApp or Meta.
+
+## Main Tools
+
+- [WhatsApp Link Generator](https://walinks.github.io/): Create wa.me click-to-chat links with optional pre-filled messages, QR codes, bulk generation (up to 100 numbers), message templates, and local link history
+- [WhatsApp Tools Hub](https://walinks.github.io/whatsapp-tools): Overview of all free WhatsApp tools
+- [Chat Button & Widget Generator](https://walinks.github.io/whatsapp-chat-button-generator): Design and copy HTML for a floating WhatsApp chat button for websites
+- [Text Formatter & Font Styler](https://walinks.github.io/whatsapp-text-formatter): Add bold, italic, strikethrough, lists and fancy fonts with live preview
+- [Chat Export Viewer & Stats](https://walinks.github.io/whatsapp-chat-viewer-stats): Privately open exported WhatsApp chat .txt files, search them, and view participation stats
+
+## WhatsApp Group Directories
+
+- [All WhatsApp Groups](https://walinks.github.io/whatsapp-groups): Main directory of curated public WhatsApp groups
+- [Jobs WhatsApp Groups](https://walinks.github.io/jobs-whatsapp-groups): Job-related groups
+- [Pakistan Jobs Groups](https://walinks.github.io/pakistan-jobs-whatsapp-groups): Pakistan-focused job groups
+- [UAE & Gulf Jobs Groups](https://walinks.github.io/uae-gulf-jobs-whatsapp-groups): UAE and Gulf region job groups
+- [Online Earning Groups](https://walinks.github.io/online-earning-whatsapp-groups): Online earning and side-hustle groups
+- [Movies & Web Series Groups](https://walinks.github.io/movies-web-series-whatsapp-groups): Movies and web series discussion groups
+- [Netflix & Web Series Groups](https://walinks.github.io/netflix-web-series-whatsapp-groups): Netflix and OTT content groups
+- [Entertainment & Funny Groups](https://walinks.github.io/entertainment-funny-whatsapp-groups): Entertainment and funny content groups
+- [Funny Memes Groups](https://walinks.github.io/funny-memes-whatsapp-groups): Memes and humor groups
+- [Friendship Groups](https://walinks.github.io/friendship-whatsapp-groups): Friendship and social groups
+
+## About & Policies
+
+- [About](https://walinks.github.io/about): About the creator and the project’s privacy-first mission
+- [Contact](https://walinks.github.io/contact): Contact information
+- [Privacy Policy](https://walinks.github.io/privacy): Privacy policy (client-side only, no data collection)
+- [Terms of Use](https://walinks.github.io/terms): Terms of use
+- [Disclaimer](https://walinks.github.io/disclaimer): Legal disclaimer

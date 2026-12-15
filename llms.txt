@@ -27,6 +27,18 @@ WALinks is an independent collection of free client-side WhatsApp utilities. All
 - [Funny Memes Groups](https://walinks.github.io/funny-memes-whatsapp-groups): Memes and humor groups
 - [Friendship Groups](https://walinks.github.io/friendship-whatsapp-groups): Friendship and social groups
 
+
+
+## Blog
+
+- [WALinks Blog](https://walinks.github.io/blog): WhatsApp tips, guides and tutorials
+- [How to Create a WhatsApp Link With a Pre-Filled Message (wa.me Guide)](https://walinks.github.io/blog/how-to-create-whatsapp-link-with-message): Learn the wa.me link format, how to add a pre-filled message, and how to create a WhatsApp click-to-chat link in seconds. Free step-by-step guide.
+- [How to Add a WhatsApp Chat Button to Your Website (Copy-Paste Code)](https://walinks.github.io/blog/add-whatsapp-chat-button-to-website): Add a floating WhatsApp chat button to any website with simple HTML and CSS. Copy-paste code, mobile-friendly tips and click tracking included.
+- [WhatsApp Text Formatting Cheat Sheet: Bold, Italic, Strikethrough and More](https://walinks.github.io/blog/whatsapp-text-formatting-cheat-sheet): Format WhatsApp messages with bold, italic, strikethrough, monospace, lists and quotes. Simple symbol cheat sheet with examples you can copy.
+- [How to Make a WhatsApp QR Code for Your Business (and Where to Use It)](https://walinks.github.io/blog/whatsapp-qr-code-for-business): Create a WhatsApp QR code that opens a chat with your business. Step-by-step guide, design tips, size rules and the best places to put it.
+- [How to Export and Read a WhatsApp Chat on Android, iPhone and Desktop](https://walinks.github.io/blog/export-and-read-whatsapp-chat): Learn how to export a WhatsApp chat as a text file on Android and iPhone, then open, search and analyse it privately in your browser.
+- [How to Find and Join WhatsApp Groups Safely (and Avoid Scams)](https://walinks.github.io/blog/join-whatsapp-groups-safely): Find active WhatsApp groups for jobs, movies, friendship and more, and learn the safety checks that help you avoid scams and spam before you join.
+
 ## About & Policies
 
 - [About](https://walinks.github.io/about): About the creator and the project’s privacy-first mission

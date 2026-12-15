@@ -79,7 +79,10 @@
       "Message Templates",
       "Link History",
       "Country Code Selector",
-      "Mobile Compatible"
+      "Mobile Compatible",
+      "Chat Button Generator",
+      "Text Formatter & Font Styler",
+      "Chat Export Viewer & Stats Reader"
     ],
     "creator": {
       "@type": "Organization",
@@ -242,6 +245,117 @@
         font-size: 1.3rem;
       }
     }
+
+    /* === BLOG PREVIEW SECTION === */
+    .blog-preview-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .blog-preview-card {
+      padding: 0;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .blog-preview-card:hover { transform: translateY(-4px); }
+    .blog-preview-img {
+      width: 100%;
+      aspect-ratio: 1200 / 630;
+      object-fit: cover;
+      display: block;
+    }
+    .blog-preview-body {
+      padding: 22px 24px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+    .blog-preview-meta {
+      font-size: .75rem;
+      font-weight: 600;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      color: var(--ink-mute);
+    }
+    .blog-preview-cat { color: var(--green-primary); }
+    .blog-preview-title {
+      font-size: 1.08rem;
+      line-height: 1.35;
+      letter-spacing: -.01em;
+    }
+    .blog-preview-title a { color: var(--ink); transition: var(--transition); }
+    .blog-preview-title a:hover { color: var(--green-deep); }
+    .blog-preview-desc {
+      font-size: .9rem;
+      color: var(--ink-3);
+      line-height: 1.6;
+      flex: 1;
+    }
+    .blog-preview-more {
+      font-size: .88rem;
+      font-weight: 600;
+      color: var(--green-deep);
+      transition: var(--transition);
+    }
+    .blog-preview-more:hover { color: var(--green-primary); }
+
+    @media (max-width: 900px) {
+      .blog-preview-grid { grid-template-columns: 1fr; max-width: 520px; margin: 0 auto; }
+    }
+
+    /* === TOOLS PREVIEW SECTION === */
+    .tools-preview-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .tools-preview-card {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 28px 24px;
+      text-align: left;
+      color: inherit;
+      transition: var(--transition);
+    }
+    .tools-preview-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--green-primary);
+      box-shadow: var(--shadow-md);
+    }
+    .tools-preview-icon {
+      font-size: 1.9rem;
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+    .tools-preview-title {
+      font-size: 1.02rem;
+      line-height: 1.35;
+      color: var(--ink);
+      letter-spacing: -.01em;
+    }
+    .tools-preview-desc {
+      font-size: .88rem;
+      color: var(--ink-3);
+      line-height: 1.6;
+      flex: 1;
+    }
+    .tools-preview-cta {
+      font-size: .86rem;
+      font-weight: 600;
+      color: var(--green-deep);
+      transition: var(--transition);
+    }
+    .tools-preview-card:hover .tools-preview-cta { color: var(--green-primary); }
+
+    @media (max-width: 1024px) {
+      .tools-preview-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 560px) {
+      .tools-preview-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 
@@ -351,19 +465,19 @@
     <div class="container">
       <div class="stats-grid">
         <div class="stat-item" data-reveal>
-          <div class="stat-number"><span data-counter="25000">0</span><sup>+</sup></div>
+          <div class="stat-number"><span data-counter="25000" data-counter-animate>0</span><sup>+</sup></div>
           <div class="stat-label">Links Generated</div>
         </div>
         <div class="stat-item" data-reveal data-reveal-delay="2">
-          <div class="stat-number"><span data-counter="180">0</span><sup>+</sup></div>
+          <div class="stat-number"><span data-counter="180" data-counter-animate>0</span><sup>+</sup></div>
           <div class="stat-label">Countries Supported</div>
         </div>
         <div class="stat-item" data-reveal data-reveal-delay="3">
-          <div class="stat-number"><span data-counter="50000">0</span><sup>+</sup></div>
+          <div class="stat-number"><span data-counter="50000" data-counter-animate>0</span><sup>+</sup></div>
           <div class="stat-label">Monthly Users</div>
         </div>
         <div class="stat-item" data-reveal data-reveal-delay="4">
-          <div class="stat-number"><span data-counter="100">0</span><sup>%</sup></div>
+          <div class="stat-number"><span data-counter="100" data-counter-animate>0</span><sup>%</sup></div>
           <div class="stat-label">Free Forever</div>
         </div>
       </div>
@@ -594,6 +708,147 @@
     </div>
   </section>
 
+  <!-- ══ SECTION 3C: BLOG PREVIEW ══ -->
+  <section class="section section--alt" id="blog" aria-labelledby="blog-title">
+    <div class="container">
+      <div class="section-header section-header--center" data-reveal>
+        <p class="section-label">From the Blog</p>
+        <h2 class="section-title" id="blog-title">WhatsApp Tips, Guides &amp; Tutorials</h2>
+        <p class="section-subtitle">
+          Short, practical guides on wa.me links, chat buttons, QR codes and more — each one paired with a free tool.
+        </p>
+      </div>
+
+      <div class="blog-preview-grid">
+
+        <article class="card blog-preview-card" data-reveal data-reveal-delay="1">
+          <a href="/blog/how-to-create-whatsapp-link-with-message" tabindex="-1" aria-hidden="true">
+            <img class="blog-preview-img"
+                 src="/img/create-whatsapp-link-with-message.webp"
+                 width="1200" height="630" loading="lazy" decoding="async"
+                 alt="A chat bubble connected to a link icon, illustrating a WhatsApp wa.me link with a pre-filled message" />
+          </a>
+          <div class="blog-preview-body">
+            <p class="blog-preview-meta"><span class="blog-preview-cat">Guides</span> · 5 min read</p>
+            <h3 class="blog-preview-title">
+              <a href="/blog/how-to-create-whatsapp-link-with-message">How to Create a WhatsApp Link With a Pre-Filled Message (wa.me Guide)</a>
+            </h3>
+            <p class="blog-preview-desc">
+              Learn the wa.me link format, how to add a pre-filled message, and how to create a click-to-chat link in seconds.
+            </p>
+            <a class="blog-preview-more" href="/blog/how-to-create-whatsapp-link-with-message">Read the guide &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card blog-preview-card" data-reveal data-reveal-delay="2">
+          <a href="/blog/add-whatsapp-chat-button-to-website" tabindex="-1" aria-hidden="true">
+            <img class="blog-preview-img"
+                 src="/img/whatsapp-chat-button-to-website.webp"
+                 width="1200" height="630" loading="lazy" decoding="async"
+                 alt="A browser window with a green floating WhatsApp chat button in the bottom corner" />
+          </a>
+          <div class="blog-preview-body">
+            <p class="blog-preview-meta"><span class="blog-preview-cat">Website tips</span> · 4 min read</p>
+            <h3 class="blog-preview-title">
+              <a href="/blog/add-whatsapp-chat-button-to-website">How to Add a WhatsApp Chat Button to Your Website (Copy-Paste Code)</a>
+            </h3>
+            <p class="blog-preview-desc">
+              Add a floating WhatsApp button to any site with simple HTML and CSS — mobile-friendly, with click tracking.
+            </p>
+            <a class="blog-preview-more" href="/blog/add-whatsapp-chat-button-to-website">Read the guide &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card blog-preview-card" data-reveal data-reveal-delay="3">
+          <a href="/blog/whatsapp-qr-code-for-business" tabindex="-1" aria-hidden="true">
+            <img class="blog-preview-img"
+                 src="/img/whatsapp-qr-code-business.webp"
+                 width="1200" height="630" loading="lazy" decoding="async"
+                 alt="A QR code placed next to a phone screen showing a WhatsApp chat" />
+          </a>
+          <div class="blog-preview-body">
+            <p class="blog-preview-meta"><span class="blog-preview-cat">Business</span> · 4 min read</p>
+            <h3 class="blog-preview-title">
+              <a href="/blog/whatsapp-qr-code-for-business">How to Make a WhatsApp QR Code for Your Business (and Where to Use It)</a>
+            </h3>
+            <p class="blog-preview-desc">
+              Create a WhatsApp QR code that opens a chat with your business — design tips, size rules and where to place it.
+            </p>
+            <a class="blog-preview-more" href="/blog/whatsapp-qr-code-for-business">Read the guide &rarr;</a>
+          </div>
+        </article>
+
+      </div>
+
+      <div style="text-align:center;margin-top:36px" data-reveal>
+        <a href="/blog" class="btn btn--primary btn--lg">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+          View All Articles
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ SECTION 3D: TOOLS PREVIEW ══ -->
+  <section class="section" id="tools" aria-labelledby="tools-title">
+    <div class="container">
+      <div class="section-header section-header--center" data-reveal>
+        <p class="section-label">Free Toolkit</p>
+        <h2 class="section-title" id="tools-title">More Free WhatsApp Tools</h2>
+        <p class="section-subtitle">
+          Beyond the link generator — a chat button builder, a text formatter and a private chat export viewer. All free, no sign-up, everything runs in your browser.
+        </p>
+      </div>
+
+      <div class="tools-preview-grid">
+
+        <a class="card tools-preview-card" href="/#generator" data-reveal data-reveal-delay="1">
+          <span class="tools-preview-icon" aria-hidden="true">🔗</span>
+          <h3 class="tools-preview-title">WhatsApp Link Generator</h3>
+          <p class="tools-preview-desc">
+            Create wa.me click-to-chat links with a pre-filled message, bulk links, templates and QR codes.
+          </p>
+          <span class="tools-preview-cta">Open tool &rarr;</span>
+        </a>
+
+        <a class="card tools-preview-card" href="/whatsapp-chat-button-generator" data-reveal data-reveal-delay="2">
+          <span class="tools-preview-icon" aria-hidden="true">💬</span>
+          <h3 class="tools-preview-title">Chat Button &amp; Widget Generator</h3>
+          <p class="tools-preview-desc">
+            Design a floating WhatsApp button for your website and copy the ready-to-paste HTML code.
+          </p>
+          <span class="tools-preview-cta">Open tool &rarr;</span>
+        </a>
+
+        <a class="card tools-preview-card" href="/whatsapp-text-formatter" data-reveal data-reveal-delay="3">
+          <span class="tools-preview-icon" aria-hidden="true">✍️</span>
+          <h3 class="tools-preview-title">Text Formatter &amp; Font Styler</h3>
+          <p class="tools-preview-desc">
+            Add bold, italic, strikethrough, lists and fancy fonts with a live message preview.
+          </p>
+          <span class="tools-preview-cta">Open tool &rarr;</span>
+        </a>
+
+        <a class="card tools-preview-card" href="/whatsapp-chat-viewer-stats" data-reveal data-reveal-delay="4">
+          <span class="tools-preview-icon" aria-hidden="true">📊</span>
+          <h3 class="tools-preview-title">Chat Export Viewer &amp; Stats Reader</h3>
+          <p class="tools-preview-desc">
+            Open an exported chat .txt privately, search it, and see who chats the most and when.
+          </p>
+          <span class="tools-preview-cta">Open tool &rarr;</span>
+        </a>
+
+      </div>
+
+      <div style="text-align:center;margin-top:36px" data-reveal>
+        <a href="/whatsapp-tools" class="btn btn--primary btn--lg">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+          Browse All Free Tools
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- ══ SECTION 4: FEATURES ══ -->
   <section class="section" id="features" aria-labelledby="features-title">
     <div class="container">
@@ -673,7 +928,7 @@
           <div class="feature-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
           </div>
-          <h3 class="feature-title">Privacy-First & Secure</h3>
+          <h3 class="feature-title">Privacy-First &amp; Secure</h3>
           <p class="feature-desc">We never store your phone numbers or messages on any server. The tool runs entirely client-side — your data never leaves your browser.</p>
         </article>
 
@@ -708,7 +963,7 @@
         </div>
         <div class="step-card card" role="listitem" data-reveal data-reveal-delay="4">
           <div class="step-number" aria-hidden="true">4</div>
-          <h3 class="step-title">Copy & Share</h3>
+          <h3 class="step-title">Copy &amp; Share</h3>
           <p class="step-desc">Copy your generated wa.me link, download the QR code, or open it directly in WhatsApp. Share anywhere instantly.</p>
         </div>
       </div>
@@ -729,7 +984,7 @@
         <article class="card usecase-card" data-reveal data-reveal-delay="1">
           <div class="usecase-icon" aria-hidden="true">🏪</div>
           <div>
-            <h3 class="usecase-title">Small Businesses & Retail</h3>
+            <h3 class="usecase-title">Small Businesses &amp; Retail</h3>
             <p class="usecase-desc">Add a "Chat on WhatsApp" button to your website, Google Business profile, or social media bio. Let customers reach you instantly without searching for your number. Reduces friction and increases inquiries.</p>
           </div>
         </article>
@@ -737,7 +992,7 @@
         <article class="card usecase-card" data-reveal data-reveal-delay="2">
           <div class="usecase-icon" aria-hidden="true">📱</div>
           <div>
-            <h3 class="usecase-title">Digital Marketing & Campaigns</h3>
+            <h3 class="usecase-title">Digital Marketing &amp; Campaigns</h3>
             <p class="usecase-desc">Embed WA.me links in email campaigns, SMS, Instagram stories, and Facebook ads. Pre-fill messages like "I'm interested in [offer]" to capture intent and increase conversion rates on marketing campaigns.</p>
           </div>
         </article>
@@ -745,7 +1000,7 @@
         <article class="card usecase-card" data-reveal data-reveal-delay="3">
           <div class="usecase-icon" aria-hidden="true">🛒</div>
           <div>
-            <h3 class="usecase-title">E-Commerce & Online Stores</h3>
+            <h3 class="usecase-title">E-Commerce &amp; Online Stores</h3>
             <p class="usecase-desc">Place a WhatsApp link on product pages so customers can ask questions before buying. Use pre-filled messages like "I want to order [product]" to speed up the sales process for your online store.</p>
           </div>
         </article>
@@ -753,7 +1008,7 @@
         <article class="card usecase-card" data-reveal data-reveal-delay="4">
           <div class="usecase-icon" aria-hidden="true">🎓</div>
           <div>
-            <h3 class="usecase-title">Education & Tutoring</h3>
+            <h3 class="usecase-title">Education &amp; Tutoring</h3>
             <p class="usecase-desc">Teachers and tutors can share WhatsApp links with students or parents for quick communication. Coaching institutes use QR codes on flyers so prospective students can reach them in one scan.</p>
           </div>
         </article>
@@ -761,7 +1016,7 @@
         <article class="card usecase-card" data-reveal data-reveal-delay="5">
           <div class="usecase-icon" aria-hidden="true">🏥</div>
           <div>
-            <h3 class="usecase-title">Healthcare & Clinics</h3>
+            <h3 class="usecase-title">Healthcare &amp; Clinics</h3>
             <p class="usecase-desc">Clinics and healthcare providers can let patients book appointments or ask questions via WhatsApp. A pre-filled message like "I'd like to book an appointment" makes the process even easier for patients.</p>
           </div>
         </article>
@@ -769,7 +1024,7 @@
         <article class="card usecase-card" data-reveal data-reveal-delay="6">
           <div class="usecase-icon" aria-hidden="true">🏠</div>
           <div>
-            <h3 class="usecase-title">Real Estate & Property</h3>
+            <h3 class="usecase-title">Real Estate &amp; Property</h3>
             <p class="usecase-desc">Real estate agents add WhatsApp links to property listings. Interested buyers click once to start a conversation. QR codes on "For Sale" boards let prospects message instantly while viewing the property.</p>
           </div>
         </article>
@@ -803,7 +1058,7 @@
 
         <article class="card format-card" data-reveal data-reveal-delay="3">
           <h3 class="format-title">WhatsApp API Format (wa.me)</h3>
-          <div class="format-code">https://api.whatsapp.com/send?phone=[phone]&text=Hi</div>
+          <div class="format-code">https://api.whatsapp.com/send?phone=[phone]&amp;text=Hi</div>
           <p class="format-desc">The older API format still widely supported. Works identically to wa.me links. Both formats open WhatsApp on mobile apps and WhatsApp Web for desktop users.</p>
         </article>
 
@@ -815,7 +1070,7 @@
 
         <article class="card format-card" data-reveal data-reveal-delay="5">
           <h3 class="format-title">Message URL Encoding</h3>
-          <div class="format-code">Spaces = %20, & = %26, ? = %3F</div>
+          <div class="format-code">Spaces = %20, &amp; = %26, ? = %3F</div>
           <p class="format-desc">Messages in WhatsApp links must be URL-encoded. Our generator handles this automatically — just type your message in plain English and we encode it for you correctly every time.</p>
         </article>
 
@@ -865,7 +1120,8 @@
           <div class="about-card-stack">
             <div class="about-card-main">
               <div class="about-card-stat">
-                <div class="about-card-stat-num"><span data-counter="2000000000">0</span></div>
+                <!-- STATIC FIGURE: no data-counter attribute, never animates -->
+                <div class="about-card-stat-num">2,000,000,000</div>
                 <div class="about-card-stat-lbl">WhatsApp Users Worldwide</div>
               </div>
               <div class="about-card-list">
@@ -922,13 +1178,13 @@
         </div>
 
         <div class="seo-block" data-reveal data-reveal-delay="3">
-          <h3>WhatsApp Link for Business & WhatsApp Business API</h3>
+          <h3>WhatsApp Link for Business &amp; WhatsApp Business API</h3>
           <p>WhatsApp Business links work exactly the same as personal links — the wa.me URL format is identical. The difference is the type of account the number belongs to. Adding a WhatsApp link to your Google Business listing, website, and social media can significantly increase customer contact rates.</p>
           <p>Businesses using the WhatsApp Business API can use the same wa.me link format. Pre-filled messages are especially powerful for businesses — they help qualify leads before the conversation even starts.</p>
         </div>
 
         <div class="seo-block" data-reveal data-reveal-delay="4">
-          <h3>WhatsApp QR Code: What It Is & How to Use It</h3>
+          <h3>WhatsApp QR Code: What It Is &amp; How to Use It</h3>
           <p>A WhatsApp QR code is simply a wa.me link encoded as a visual QR image. When scanned with a smartphone camera, it opens WhatsApp exactly like clicking the link. QR codes are perfect for print materials — business cards, flyers, restaurant menus, event banners, and product packaging.</p>
           <p>WALink Generator creates high-resolution downloadable QR codes for any WhatsApp link. Just generate your link and click the QR Code button. Download the PNG and use it in any design application or print it directly.</p>
         </div>

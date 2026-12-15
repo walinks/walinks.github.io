@@ -28,6 +28,7 @@ const Footer = (() => {
       { label: 'Terms of Use',   href: '/terms'     },
       { label: 'Contact',        href: '/contact'     },
       { label: 'Disclaimer',        href: '/disclaimer'     },
+      { label: 'Blog',        href: '/blog'     },
     ],
   };
 

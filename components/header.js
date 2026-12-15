@@ -7,7 +7,7 @@ const Header = (() => {
     { label: 'Generator',  href: '/#generator' },
     { label: 'Features',   href: '/#features'  },
     { label: 'How It Works', href: '/#how-it-works' },
-    { label: 'Use Cases',  href: '/#use-cases'  },
+    { label: 'Blog',  href: '/blog'  },
     { label: 'FAQ',        href: '/#faq'        },
     { label: 'Free Tools', href: '/whatsapp-tools' },
     { label: 'WhatsApp Groups', href: '/whatsapp-groups' },

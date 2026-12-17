@@ -111,6 +111,90 @@ const Header = (() => {
         padding: 12px 18px 12px 14px;
       }
 
+      /* Floating New Year Card Widget right below WhatsApp Share */
+      .ny-card-widget {
+        position: fixed;
+        right: 0;
+        top: calc(50% + 62px);
+        transform: translateY(-50%);
+        z-index: 998;
+        display: flex;
+        align-items: center;
+        gap: 0;
+        background: linear-gradient(135deg, #F59E0B 0%, #D97706 55%, #0D1F17 100%);
+        color: #ffffff;
+        text-decoration: none;
+        padding: 11px 14px 11px 12px;
+        border-radius: 30px 0 0 30px;
+        box-shadow: -4px 6px 20px rgba(245, 158, 11, 0.35), 0 2px 8px rgba(0, 0, 0, 0.14);
+        cursor: pointer;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-right: none;
+        transition: padding 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                    box-shadow 0.35s ease,
+                    gap 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                    transform 0.3s ease;
+        overflow: hidden;
+        animation: nyFloatIn 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+
+      .ny-card-widget:hover,
+      .ny-card-widget:focus-visible {
+        gap: 10px;
+        padding: 11px 18px 11px 14px;
+        box-shadow: -6px 8px 28px rgba(245, 158, 11, 0.55), 0 4px 12px rgba(0, 0, 0, 0.2);
+        outline: none;
+      }
+
+      .ny-card-widget__icon {
+        position: relative;
+        width: 28px;
+        height: 28px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+
+      .ny-card-widget__icon svg {
+        width: 24px;
+        height: 24px;
+        position: relative;
+        z-index: 1;
+        transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+      }
+
+      .ny-card-widget:hover .ny-card-widget__icon svg {
+        transform: rotate(15deg) scale(1.12);
+      }
+
+      .ny-card-widget__text {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-size: 13.5px;
+        font-weight: 600;
+        letter-spacing: 0.2px;
+        white-space: nowrap;
+        max-width: 0;
+        opacity: 0;
+        transform: translateX(10px);
+        transition: max-width 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+                    opacity 0.3s ease,
+                    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      .ny-card-widget:hover .ny-card-widget__text,
+      .ny-card-widget:focus-visible .ny-card-widget__text,
+      .ny-card-widget.is-peeking .ny-card-widget__text {
+        max-width: 150px;
+        opacity: 1;
+        transform: translateX(0);
+      }
+
+      .ny-card-widget.is-peeking {
+        gap: 10px;
+        padding: 11px 18px 11px 14px;
+      }
+
       @keyframes waPulseRing {
         0%   { transform: scale(0.85); opacity: 0.75; }
         70%  { transform: scale(1.45); opacity: 0; }
@@ -118,6 +202,11 @@ const Header = (() => {
       }
 
       @keyframes waFloatIn {
+        0%   { transform: translate(100%, -50%); opacity: 0; }
+        100% { transform: translate(0, -50%); opacity: 1; }
+      }
+
+      @keyframes nyFloatIn {
         0%   { transform: translate(100%, -50%); opacity: 0; }
         100% { transform: translate(0, -50%); opacity: 1; }
       }
@@ -136,6 +225,22 @@ const Header = (() => {
         }
         .wa-share-widget__text {
           font-size: 13px;
+        }
+
+        .ny-card-widget {
+          top: calc(50% + 54px);
+          padding: 9px 10px 9px 10px;
+        }
+        .ny-card-widget__icon {
+          width: 24px;
+          height: 24px;
+        }
+        .ny-card-widget__icon svg {
+          width: 20px;
+          height: 20px;
+        }
+        .ny-card-widget__text {
+          font-size: 12.5px;
         }
       }
     `;
@@ -207,14 +312,31 @@ const Header = (() => {
     </svg>
   </span>
   <span class="wa-share-widget__text">Share with friends</span>
+</a>
+
+<!-- Floating Middle-Right New Year Card Button -->
+<a
+  href="/new-year.html"
+  class="ny-card-widget"
+  id="ny-card-widget"
+  aria-label="Open interactive New Year wishing card"
+>
+  <span class="ny-card-widget__icon" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 3l1.9 4.2L18 9.1l-4.1 1.9L12 15.2l-1.9-4.2L6 9.1l4.1-1.9L12 3z"/>
+      <path d="M19 15l.9 2 2 .9-2 .9-.9 2-.9-2-2-.9 2-.9.9-2z"/>
+      <path d="M5 16l.7 1.5L7.2 18l-1.5.7L5 20.2l-.7-1.5L2.8 18l1.5-.7L5 16z"/>
+    </svg>
+  </span>
+  <span class="ny-card-widget__text">New Year Card</span>
 </a>`;
   }
 
   function initShareWidget() {
     const shareBtn = document.getElementById('wa-share-widget');
+    const nyBtn    = document.getElementById('ny-card-widget');
     if (!shareBtn) return;
 
-    // Update the WhatsApp share link dynamically with the current page
     const updateShareUrl = () => {
       const shareText = `${document.title}\n${window.location.href}`;
       shareBtn.href = `https://wa.me/?text=${encodeURIComponent(shareText)}`;
@@ -223,10 +345,13 @@ const Header = (() => {
     updateShareUrl();
     shareBtn.addEventListener('click', updateShareUrl);
 
-    // Briefly animate the message open after load so users notice it
     setTimeout(() => {
       shareBtn.classList.add('is-peeking');
-      setTimeout(() => shareBtn.classList.remove('is-peeking'), 2800);
+      if (nyBtn) nyBtn.classList.add('is-peeking');
+      setTimeout(() => {
+        shareBtn.classList.remove('is-peeking');
+        if (nyBtn) nyBtn.classList.remove('is-peeking');
+      }, 2800);
     }, 1200);
   }
 
@@ -237,15 +362,12 @@ const Header = (() => {
     const overlay  = document.getElementById('nav-overlay');
     if (!header || !toggle || !nav || !overlay) return;
 
-    // Initialize floating WhatsApp share widget
     initShareWidget();
 
-    // Scroll shrink (run once on load too, in case the page is restored mid-scroll)
     const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 60);
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
 
-    // Mobile toggle
     function openMenu() {
       nav.classList.add('open');
       overlay.classList.add('active');
@@ -270,11 +392,8 @@ const Header = (() => {
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
     window.addEventListener('resize', () => { if (window.innerWidth > 900) closeMenu(); });
 
-    // Close on nav link click
     nav.querySelectorAll('.nav-link').forEach(link => link.addEventListener('click', closeMenu));
 
-    // Active link: page links match the current path; on the homepage, section
-    // links ('/#features') follow the section currently in view.
     const links = Array.from(nav.querySelectorAll('.nav-link'));
     const path  = location.pathname.replace(/\/index\.html$/, '/').replace(/\.html$/, '');
     const isHome = path === '/' || path === '';
@@ -284,7 +403,6 @@ const Header = (() => {
     if (!isHome) {
       links.forEach(l => {
         const p = pathOf(l);
-        // a group category page (e.g. /jobs-whatsapp-groups) highlights "WhatsApp Groups"
         const active = p !== '/' && !l.getAttribute('href').includes('#') &&
           (path === p || (p === '/whatsapp-groups' && /whatsapp-groups$/.test(path)) ||
            (p === '/whatsapp-tools' && /^\/whatsapp-(tools|chat-button-generator|text-formatter|chat-viewer-stats)$/.test(path)));

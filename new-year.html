@@ -1,15 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JTB3YXT11C"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JTB3YXT11C');
+  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Happy New Year Wishing Card — Create &amp; Share on WhatsApp</title>
+
+  <!-- ── Primary Meta ── -->
+  <title>Happy New Year Wishing Card — Create &amp; Share on WhatsApp | WA Link</title>
   <meta name="description" content="Create a personalized, animated Happy New Year wishing card and share it instantly on WhatsApp with friends and family. Free, mobile & desktop friendly." />
+  <link rel="canonical" href="https://walinks.github.io/new-year" />
+
+  <!-- ── Open Graph ── -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://walinks.github.io/new-year" />
+  <meta property="og:title" content="Happy New Year Wishing Card — Create &amp; Share on WhatsApp" />
+  <meta property="og:description" content="Customize an animated New Year greeting card with your name, theme, and wish, then share it on WhatsApp in one tap." />
+  <meta property="og:image" content="https://walinks.github.io/img/new-year.webp" />
+  <meta property="og:site_name" content="WALink Generator" />
+
+  <!-- ── Twitter Card ── -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Happy New Year Wishing Card — Create &amp; Share on WhatsApp" />
+  <meta name="twitter:description" content="Customize an animated New Year greeting card and share it on WhatsApp in one tap." />
+  <meta name="twitter:image" content="https://walinks.github.io/img/new-year.webp" />
+
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/sections.css" />
 
   <style>
     :root {
@@ -19,14 +46,13 @@
       --ny-teal: #128C7E;
     }
 
-    .ny-page {
+    .ny-hero-stage {
       position: relative;
-      min-height: 100vh;
-      padding: 40px 0 88px;
+      padding: 44px 0 72px;
       background:
         radial-gradient(circle at 15% 15%, rgba(37, 211, 102, 0.14), transparent 45%),
         radial-gradient(circle at 85% 20%, rgba(251, 191, 36, 0.18), transparent 45%),
-        linear-gradient(180deg, #07130E 0%, #0D1F17 52%, #F7FDFB 52%, #FFFFFF 100%);
+        linear-gradient(180deg, #07130E 0%, #0D1F17 72%, #132B20 100%);
       overflow: hidden;
     }
 
@@ -42,9 +68,9 @@
     .ny-container {
       position: relative;
       z-index: 2;
-      max-width: 1120px;
+      max-width: 1140px;
       margin: 0 auto;
-      padding: 0 20px;
+      padding: 0 24px;
     }
 
     .ny-top-bar {
@@ -52,7 +78,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
       flex-wrap: wrap;
     }
 
@@ -369,8 +395,17 @@
       color: var(--ink-2);
     }
 
+    .ny-tips-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
     @media (max-width: 920px) {
       .ny-grid {
+        grid-template-columns: 1fr;
+      }
+      .ny-tips-grid {
         grid-template-columns: 1fr;
       }
       .ny-card-stage {
@@ -379,6 +414,9 @@
     }
 
     @media (max-width: 520px) {
+      .ny-container {
+        padding: 0 16px;
+      }
       .ny-panel {
         padding: 20px;
       }
@@ -394,105 +432,193 @@
 <body>
   <canvas id="ny-canvas" aria-hidden="true"></canvas>
 
-  <div class="ny-page">
-    <div class="ny-container">
-      <div class="ny-top-bar">
-        <a href="/" class="ny-back-link">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
-          Back to WALink Generator
-        </a>
-        <button type="button" class="ny-sparkle-btn" id="ny-burst-btn">
-          ✨ Celebrate Fireworks
-        </button>
+  <!-- ── Header Component ── -->
+  <div id="header-root"></div>
+
+  <main id="main-content">
+    <!-- ══ SECTION 1: INTERACTIVE NEW YEAR CARD STAGE ══ -->
+    <section class="ny-hero-stage" aria-label="New Year Greeting Card Studio">
+      <div class="ny-container">
+        <div class="ny-top-bar">
+          <a href="/" class="ny-back-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+            Back to WALink Generator
+          </a>
+          <button type="button" class="ny-sparkle-btn" id="ny-burst-btn">
+            ✨ Celebrate Fireworks
+          </button>
+        </div>
+
+        <header class="ny-hero-head">
+          <div class="ny-pill">🎉 New Year Greeting Card</div>
+          <h1>Send a <span>Sparkling New Year</span> Wish</h1>
+          <p>Customize the card below, generate your personal link, and send it to friends &amp; family on WhatsApp in one tap.</p>
+        </header>
+
+        <div class="ny-grid">
+          <!-- Live Wishing Card -->
+          <article class="ny-card-stage ny-card-stage--emerald" id="ny-card-stage" aria-live="polite">
+            <div class="ny-card-shimmer" aria-hidden="true"></div>
+
+            <div class="ny-card-top">
+              <span class="ny-year-badge" id="ny-card-year">✨ HAPPY NEW YEAR <span id="ny-year-num"></span></span>
+              <button type="button" class="ny-sparkle-btn" id="ny-shuffle-wish" title="Pick a random New Year wish">
+                🎲 Random Wish
+              </button>
+            </div>
+
+            <div class="ny-card-center">
+              <p class="ny-to-line" id="ny-preview-to">Dear Friend,</p>
+              <h2 class="ny-greeting-title" id="ny-preview-title">Wishing You Joy, Peace &amp; Big Wins!</h2>
+              <blockquote class="ny-wish-quote" id="ny-preview-msg">
+                May the coming year bring fresh opportunities, warm moments with loved ones, and every success you’ve been working toward.
+              </blockquote>
+            </div>
+
+            <div class="ny-card-footer">
+              <span class="ny-from-name" id="ny-preview-from">With warm wishes from <strong>A Friend</strong></span>
+              <span>walinks.github.io</span>
+            </div>
+          </article>
+
+          <!-- Card Customizer & Share Controls -->
+          <section class="ny-panel" aria-label="Customize and share your New Year card">
+            <h2>Personalize &amp; Share</h2>
+            <p class="ny-panel-sub">Your edits update the card and share link live.</p>
+
+            <label class="form-label">Card Theme</label>
+            <div class="ny-theme-row" role="group" aria-label="Card color theme">
+              <button type="button" class="ny-theme-chip active" data-theme="emerald">Emerald Gold</button>
+              <button type="button" class="ny-theme-chip" data-theme="aurora">Midnight Aurora</button>
+              <button type="button" class="ny-theme-chip" data-theme="rose">Champagne Rose</button>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="ny-input-to">Recipient Name (To)</label>
+              <input class="form-control" id="ny-input-to" type="text" maxlength="50" placeholder="e.g. Sarah, Ali, Team" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="ny-input-from">Your Name (From)</label>
+              <input class="form-control" id="ny-input-from" type="text" maxlength="50" placeholder="e.g. Waqas" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="ny-input-msg">New Year Message</label>
+              <textarea class="form-control" id="ny-input-msg" rows="3" maxlength="260"></textarea>
+              <div class="ny-presets" aria-label="Preset wishes">
+                <button type="button" class="ny-preset-btn" data-preset="May the coming year bring fresh opportunities, warm moments with loved ones, and every success you’ve been working toward.">Warm &amp; Inspiring</button>
+                <button type="button" class="ny-preset-btn" data-preset="Cheers to new adventures, bold goals, and 365 days of unstoppable momentum. Let’s make it our best year yet!">Bold &amp; Energetic</button>
+                <button type="button" class="ny-preset-btn" data-preset="Wishing you and your family calm mornings, good health, laughter, and blessings all year long.">Family &amp; Blessings</button>
+              </div>
+            </div>
+
+            <div class="ny-link-box">
+              <input class="ny-link-input" id="ny-share-url" type="text" readonly aria-label="Shareable card link" />
+              <button type="button" class="btn btn--outline btn--sm" id="ny-copy-link">Copy Link</button>
+            </div>
+
+            <div class="ny-share-actions">
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn ny-share-wa" id="ny-whatsapp-share">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM16.56 14C16.31 13.88 15.1 13.28 14.87 13.2C14.64 13.12 14.48 13.08 14.31 13.32C14.15 13.57 13.67 14.13 13.52 14.3C13.38 14.46 13.23 14.48 12.99 14.36C12.74 14.23 11.95 13.98 11.01 13.14C10.28 12.49 9.79 11.68 9.65 11.43C9.5 11.19 9.63 11.05 9.76 10.93C9.87 10.82 10.01 10.64 10.13 10.5C10.25 10.35 10.3 10.25 10.38 10.08C10.46 9.92 10.42 9.77 10.36 9.65C10.3 9.52 9.81 8.31 9.6 7.82C9.4 7.34 9.2 7.41 9.05 7.4C8.9 7.39 8.74 7.39 8.57 7.39C8.41 7.39 8.14 7.45 7.91 7.7C7.69 7.95 7.05 8.55 7.05 9.77C7.05 10.99 7.93 12.17 8.06 12.34C8.18 12.5 9.8 15 12.28 16.07C12.87 16.32 13.33 16.48 13.69 16.59C14.28 16.78 14.82 16.75 15.25 16.69C15.72 16.62 16.71 16.09 16.92 15.51C17.12 14.93 17.12 14.44 17.06 14.34C17 14.24 16.81 14.13 16.56 14Z"/></svg>
+                Share Card on WhatsApp
+              </a>
+              <button type="button" class="btn btn--outline" id="ny-native-share">Share via Device</button>
+              <button type="button" class="btn btn--primary" id="ny-download-png">Download PNG</button>
+            </div>
+          </section>
+        </div>
       </div>
+    </section>
 
-      <header class="ny-hero-head">
-        <div class="ny-pill">🎉 New Year Greeting Card</div>
-        <h1>Send a <span>Sparkling New Year</span> Wish</h1>
-        <p>Customize the card below, generate your personal link, and send it to friends &amp; family on WhatsApp in one tap.</p>
-      </header>
+    <!-- ══ SECTION 2: HOW TO SPREAD THE CARD ══ -->
+    <section class="section section--alt" id="spread-card" aria-labelledby="spread-title">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <p class="section-label">Viral Sharing</p>
+          <h2 class="section-title" id="spread-title">Share Across Chats, Groups &amp; Statuses</h2>
+          <p class="section-subtitle">Make your New Year greeting stand out on both mobile phones and desktop screens.</p>
+        </div>
 
-      <div class="ny-grid">
-        <!-- Live Wishing Card -->
-        <article class="ny-card-stage ny-card-stage--emerald" id="ny-card-stage" aria-live="polite">
-          <div class="ny-card-shimmer" aria-hidden="true"></div>
+        <div class="ny-tips-grid">
+          <article class="card">
+            <h3 style="margin-bottom:10px;">1. Personalized Link</h3>
+            <p style="color:var(--ink-3);">Every name, theme, and wish updates the URL query string automatically so friends see their name right when they open it.</p>
+          </article>
+          <article class="card">
+            <h3 style="margin-bottom:10px;">2. Downloadable PNG Card</h3>
+            <p style="color:var(--ink-3);">Export a square 1080×1080 image to send directly in WhatsApp chats, family groups, or social stories.</p>
+          </article>
+          <article class="card">
+            <h3 style="margin-bottom:10px;">3. Pair With WA Links</h3>
+            <p style="color:var(--ink-3);">Need a direct click-to-chat link with a custom New Year message for clients or leads? Jump to the <a href="/#generator" style="color:var(--green-deep);font-weight:600;">WA Link Generator</a>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-          <div class="ny-card-top">
-            <span class="ny-year-badge" id="ny-card-year">✨ HAPPY NEW YEAR <span id="ny-year-num"></span></span>
-            <button type="button" class="ny-sparkle-btn" id="ny-shuffle-wish" title="Pick a random New Year wish">
-              🎲 Random Wish
+    <!-- ══ SECTION 3: NEW YEAR CARD FAQ ══ -->
+    <section class="section" id="ny-faq" aria-labelledby="ny-faq-title">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <p class="section-label">Quick Answers</p>
+          <h2 class="section-title" id="ny-faq-title">New Year Card FAQs</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              How does someone see the personalized name and message I enter?
+              <span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
             </button>
-          </div>
-
-          <div class="ny-card-center">
-            <p class="ny-to-line" id="ny-preview-to">Dear Friend,</p>
-            <h2 class="ny-greeting-title" id="ny-preview-title">Wishing You Joy, Peace &amp; Big Wins!</h2>
-            <blockquote class="ny-wish-quote" id="ny-preview-msg">
-              May the coming year bring fresh opportunities, warm moments with loved ones, and every success you’ve been working toward.
-            </blockquote>
-          </div>
-
-          <div class="ny-card-footer">
-            <span class="ny-from-name" id="ny-preview-from">With warm wishes from <strong>A Friend</strong></span>
-            <span>walinks.github.io</span>
-          </div>
-        </article>
-
-        <!-- Card Customizer & Share Controls -->
-        <section class="ny-panel" aria-label="Customize and share your New Year card">
-          <h2>Personalize &amp; Share</h2>
-          <p class="ny-panel-sub">Your edits update the card and share link live.</p>
-
-          <label class="form-label">Card Theme</label>
-          <div class="ny-theme-row" role="group" aria-label="Card color theme">
-            <button type="button" class="ny-theme-chip active" data-theme="emerald">Emerald Gold</button>
-            <button type="button" class="ny-theme-chip" data-theme="aurora">Midnight Aurora</button>
-            <button type="button" class="ny-theme-chip" data-theme="rose">Champagne Rose</button>
-          </div>
-
-          <div class="form-group">
-            <label class="form-label" for="ny-input-to">Recipient Name (To)</label>
-            <input class="form-control" id="ny-input-to" type="text" maxlength="50" placeholder="e.g. Sarah, Ali, Team" />
-          </div>
-
-          <div class="form-group">
-            <label class="form-label" for="ny-input-from">Your Name (From)</label>
-            <input class="form-control" id="ny-input-from" type="text" maxlength="50" placeholder="e.g. Waqas" />
-          </div>
-
-          <div class="form-group">
-            <label class="form-label" for="ny-input-msg">New Year Message</label>
-            <textarea class="form-control" id="ny-input-msg" rows="3" maxlength="260"></textarea>
-            <div class="ny-presets" aria-label="Preset wishes">
-              <button type="button" class="ny-preset-btn" data-preset="May the coming year bring fresh opportunities, warm moments with loved ones, and every success you’ve been working toward.">Warm &amp; Inspiring</button>
-              <button type="button" class="ny-preset-btn" data-preset="Cheers to new adventures, bold goals, and 365 days of unstoppable momentum. Let’s make it our best year yet!">Bold &amp; Energetic</button>
-              <button type="button" class="ny-preset-btn" data-preset="Wishing you and your family calm mornings, good health, laughter, and blessings all year long.">Family &amp; Blessings</button>
+            <div class="faq-a" hidden>
+              <p>Your recipient name, sender name, theme, and wish are encoded directly into the shareable link URL. When your friend opens that link, the card loads with your exact customization.</p>
             </div>
           </div>
 
-          <div class="ny-link-box">
-            <input class="ny-link-input" id="ny-share-url" type="text" readonly aria-label="Shareable card link" />
-            <button type="button" class="btn btn--outline btn--sm" id="ny-copy-link">Copy Link</button>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              Can I download the card image to send on WhatsApp?
+              <span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+            </button>
+            <div class="faq-a" hidden>
+              <p>Yes! Click <strong>Download PNG</strong> to save a high-resolution card image to your phone or computer and attach it to any chat or status.</p>
+            </div>
           </div>
-
-          <div class="ny-share-actions">
-            <a href="#" target="_blank" rel="noopener noreferrer" class="btn ny-share-wa" id="ny-whatsapp-share">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM16.56 14C16.31 13.88 15.1 13.28 14.87 13.2C14.64 13.12 14.48 13.08 14.31 13.32C14.15 13.57 13.67 14.13 13.52 14.3C13.38 14.46 13.23 14.48 12.99 14.36C12.74 14.23 11.95 13.98 11.01 13.14C10.28 12.49 9.79 11.68 9.65 11.43C9.5 11.19 9.63 11.05 9.76 10.93C9.87 10.82 10.01 10.64 10.13 10.5C10.25 10.35 10.3 10.25 10.38 10.08C10.46 9.92 10.42 9.77 10.36 9.65C10.3 9.52 9.81 8.31 9.6 7.82C9.4 7.34 9.2 7.41 9.05 7.4C8.9 7.39 8.74 7.39 8.57 7.39C8.41 7.39 8.14 7.45 7.91 7.7C7.69 7.95 7.05 8.55 7.05 9.77C7.05 10.99 7.93 12.17 8.06 12.34C8.18 12.5 9.8 15 12.28 16.07C12.87 16.32 13.33 16.48 13.69 16.59C14.28 16.78 14.82 16.75 15.25 16.69C15.72 16.62 16.71 16.09 16.92 15.51C17.12 14.93 17.12 14.44 17.06 14.34C17 14.24 16.81 14.13 16.56 14Z"/></svg>
-              Share Card on WhatsApp
-            </a>
-            <button type="button" class="btn btn--outline" id="ny-native-share">Share via Device</button>
-            <button type="button" class="btn btn--primary" id="ny-download-png">Download PNG</button>
-          </div>
-        </section>
+        </div>
       </div>
-    </div>
-  </div>
+    </section>
+  </main>
 
+  <!-- ── Footer Component ── -->
+  <div id="footer-root"></div>
+
+  <!-- ── Toast Container & Back to Top ── -->
   <div id="toast-container" aria-live="polite" aria-atomic="false"></div>
+  <button id="back-top" aria-label="Scroll back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- ── Site Scripts ── -->
+  <script src="components/header.js"></script>
+  <script src="components/footer.js"></script>
+  <script src="js/app.js"></script>
 
   <script>
     (() => {
-      // Target upcoming New Year (2027 if currently late 2026)
+      if (typeof Header !== 'undefined' && Header.mount) Header.mount('#header-root');
+      if (typeof Footer !== 'undefined' && Footer.mount) Footer.mount('#footer-root');
+
+      // Lightweight FAQ accordion support on this standalone page
+      document.querySelectorAll('.faq-q').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const expanded = btn.getAttribute('aria-expanded') === 'true';
+          const answer = btn.nextElementSibling;
+          btn.setAttribute('aria-expanded', String(!expanded));
+          if (answer) answer.hidden = expanded;
+        });
+      });
+
       const now = new Date();
       const targetYear = now.getMonth() >= 10 ? now.getFullYear() + 1 : now.getFullYear();
 
@@ -546,6 +672,12 @@
         return url.toString();
       }
 
+      function escapeHtml(str) {
+        return str.replace(/[&<>"']/g, c => ({
+          '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+        }[c]));
+      }
+
       function syncUI() {
         elStage.className = `ny-card-stage ny-card-stage--${state.theme}`;
         document.querySelectorAll('.ny-theme-chip').forEach(btn => {
@@ -564,12 +696,6 @@
 
         const waText = `✨ Happy New Year ${targetYear}${state.to ? ` to ${state.to}` : ''}! ✨\n\n"${state.msg || WISHES[0]}"\n\nOpen your animated wishing card here:\n${shareUrl}`;
         elWaShare.href = `https://wa.me/?text=${encodeURIComponent(waText)}`;
-      }
-
-      function escapeHtml(str) {
-        return str.replace(/[&<>"']/g, c => ({
-          '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
-        }[c]));
       }
 
       document.querySelectorAll('.ny-theme-chip').forEach(btn => {
@@ -628,7 +754,6 @@
         }
       });
 
-      // Render card onto canvas for PNG download
       document.getElementById('ny-download-png').addEventListener('click', () => {
         const canvas = document.createElement('canvas');
         canvas.width = 1080;
@@ -648,7 +773,6 @@
         ctx.fillStyle = grad;
         ctx.fillRect(0, 0, 1080, 1080);
 
-        // Decorative border & sparkles
         ctx.strokeStyle = palette[2];
         ctx.lineWidth = 6;
         ctx.strokeRect(48, 48, 984, 984);
@@ -697,7 +821,6 @@
         ctx.fillText(line.trim(), x, y);
       }
 
-      // Lightweight Fireworks & Confetti Canvas
       const fxCanvas = document.getElementById('ny-canvas');
       const fxCtx = fxCanvas.getContext('2d');
       let particles = [];

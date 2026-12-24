@@ -169,11 +169,12 @@
       transform: translateY(-3px);
     }
 
-    /* Hero Section */
+    /* Hero Section (Compact) */
     .friendship-hero {
       background: linear-gradient(135deg, #0D2E24 0%, #1A5D4A 100%);
       position: relative;
       overflow: hidden;
+      padding: 96px 0 44px;
     }
     .friendship-hero .hero-title,
     .friendship-hero .hero-desc {
@@ -184,8 +185,8 @@
     }
     .hero-inner {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 64px;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 40px;
       align-items: center;
     }
     .hero-content { position: relative; z-index: 1; }
@@ -193,78 +194,84 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 6px 14px;
+      padding: 5px 12px;
       background: rgba(255,255,255,0.15);
       border: 1px solid rgba(255,255,255,0.3);
       border-radius: 99px;
-      font-size: .78rem;
+      font-size: .74rem;
       font-weight: 700;
       color: var(--green-light);
-      margin-bottom: 24px;
+      margin-bottom: 14px;
     }
     .hero-badge-dot {
-      width: 8px; height: 8px;
+      width: 7px; height: 7px;
       background: var(--green-primary);
       border-radius: 50%;
     }
     .hero-title {
-      font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+      font-size: clamp(1.85rem, 3.6vw, 2.75rem);
       font-weight: 800;
-      margin-bottom: 22px;
+      line-height: 1.15;
+      margin-bottom: 14px;
     }
     .hero-title .accent { color: var(--green-primary); }
     .hero-desc {
-      font-size: 1.1rem;
-      line-height: 1.75;
-      margin-bottom: 36px;
+      font-size: 0.98rem;
+      line-height: 1.65;
+      margin-bottom: 22px;
+      max-width: 540px;
     }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 40px; }
-    .hero-trust { display: flex; align-items: center; gap: 16px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 22px; }
+    .hero-actions .btn--lg { padding: 11px 22px; font-size: .95rem; }
+    .hero-trust { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
     .hero-trust-item {
       display: flex;
       align-items: center;
       gap: 6px;
-      font-size: .82rem;
-      color: rgba(255,255,255,0.7);
+      font-size: .8rem;
+      color: rgba(255,255,255,0.75);
     }
-    .hero-trust-divider { width: 1px; height: 20px; background: rgba(255,255,255,0.2); }
+    .hero-trust-divider { width: 1px; height: 16px; background: rgba(255,255,255,0.2); }
     .hero-visual { position: relative; display: flex; justify-content: center; }
     .hero-phone-mockup {
-      width: 280px;
+      width: 240px;
       background: var(--surface);
-      border-radius: 36px;
+      border-radius: 26px;
       border: 2px solid var(--border);
       box-shadow: var(--shadow-lg);
       overflow: hidden;
     }
     .phone-header {
       background: var(--green-deep);
-      padding: 14px 18px;
+      padding: 10px 14px;
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
       color: #fff;
+      font-size: .85rem;
+      font-weight: 600;
     }
     .phone-avatar {
-      width: 36px; height: 36px;
+      width: 30px; height: 30px;
       border-radius: 50%;
       background: var(--green-primary);
       display: flex;
       align-items: center;
       justify-content: center;
+      font-size: .9rem;
     }
-    .phone-body { padding: 18px; background: #E5DDD5; min-height: 200px; }
+    .phone-body { padding: 12px; background: #E5DDD5; min-height: 135px; }
     .phone-bubble {
       background: #fff;
-      border-radius: 12px 12px 12px 2px;
-      padding: 10px 14px;
-      font-size: .82rem;
-      max-width: 85%;
-      margin-bottom: 10px;
+      border-radius: 10px 10px 10px 2px;
+      padding: 7px 11px;
+      font-size: .76rem;
+      max-width: 88%;
+      margin-bottom: 8px;
     }
     .phone-bubble--sent {
       background: var(--green-light);
-      border-radius: 12px 12px 2px 12px;
+      border-radius: 10px 10px 2px 10px;
       margin-left: auto;
     }
     .hero-float-tag {
@@ -272,21 +279,21 @@
       background: var(--surface);
       border: 1.5px solid var(--border);
       border-radius: var(--radius-md);
-      padding: 10px 14px;
+      padding: 6px 11px;
       box-shadow: var(--shadow-md);
       display: flex;
       align-items: center;
-      gap: 8px;
-      font-size: .82rem;
+      gap: 6px;
+      font-size: .74rem;
       font-weight: 600;
       white-space: nowrap;
     }
-    .hero-float-tag--1 { top: 20px; right: -30px; }
-    .hero-float-tag--2 { bottom: 30px; left: -30px; }
+    .hero-float-tag--1 { top: 12px; right: -10px; }
+    .hero-float-tag--2 { bottom: 14px; left: -10px; }
 
     /* Stats Bar */
     .stats-bar {
-      padding: 48px 0;
+      padding: 36px 0;
       background: var(--surface);
       border-top: 1px solid var(--border-light);
       border-bottom: 1px solid var(--border-light);
@@ -298,7 +305,7 @@
     }
     .stat-item {
       text-align: center;
-      padding: 16px 24px;
+      padding: 12px 24px;
       border-right: 1px solid var(--border-light);
     }
     .stat-item:last-child { border-right: none; }
@@ -311,6 +318,64 @@
       margin-bottom: 6px;
     }
     .stat-label { font-size: .82rem; color: var(--ink-mute); font-weight: 500; }
+
+    /* Text + Image Section */
+    .text-image-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+      align-items: center;
+    }
+    .text-image-content p {
+      font-size: 1rem;
+      color: var(--ink-3);
+      line-height: 1.75;
+      margin-bottom: 18px;
+    }
+    .text-image-list {
+      list-style: none;
+      margin: 20px 0 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .text-image-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: .95rem;
+      color: var(--ink-2);
+      font-weight: 500;
+    }
+    .text-image-list li::before {
+      content: "✓";
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--green-pale);
+      color: var(--green-deep);
+      font-size: .78rem;
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .text-image-media {
+      position: relative;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      background: var(--green-pale);
+    }
+    .text-image-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
 
     /* Groups Grid */
     .groups-grid {
@@ -544,12 +609,14 @@
     @media (max-width: 860px) {
       .hero-inner { grid-template-columns: 1fr; }
       .hero-visual { display: none; }
+      .text-image-grid { grid-template-columns: 1fr; gap: 36px; }
       .stats-grid { grid-template-columns: repeat(2, 1fr); }
       .features-grid { grid-template-columns: repeat(2, 1fr); }
       .steps-grid { grid-template-columns: repeat(2, 1fr); }
       .footer-inner { grid-template-columns: 1fr 1fr; }
     }
     @media (max-width: 640px) {
+      .friendship-hero { padding: 88px 0 36px; }
       .section { padding: 64px 0; }
       .features-grid { grid-template-columns: 1fr; }
       .steps-grid { grid-template-columns: 1fr; }
@@ -579,8 +646,8 @@
 
 <main id="main-content">
 
-  <!-- HERO SECTION -->
-  <section class="friendship-hero" style="padding: 100px 0 80px;">
+  <!-- HERO SECTION (Compact) -->
+  <section class="friendship-hero">
     <div class="container">
       <div class="hero-inner">
         <div class="hero-content">
@@ -589,7 +656,7 @@
             🤝 Make New Friends
           </div>
           <h1 class="hero-title">
-            Friendship & <span class="accent">Chat WhatsApp</span><br/>Groups
+            Friendship & <span class="accent">Chat WhatsApp</span> Groups
           </h1>
           <p class="hero-desc">
             Join active WhatsApp communities to meet new people, make international friends, and connect with like-minded individuals from around the world. Free and instant access.
@@ -633,6 +700,34 @@
         <div class="stat-item"><div class="stat-number">50+<span></span></div><div class="stat-label">Countries Represented</div></div>
         <div class="stat-item"><div class="stat-number">10K<span>+</span></div><div class="stat-label">Members Connected</div></div>
         <div class="stat-item"><div class="stat-number">100<span>%</span></div><div class="stat-label">Free to Join</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEXT + IMAGE SECTION -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="text-image-grid" data-reveal>
+        <div class="text-image-content">
+          <p class="section-label">Global Communities</p>
+          <h2 class="section-title">Connect Beyond Borders & Cultures</h2>
+          <p>
+            Whether you are looking to practice a new language, share daily moments, or find people who enjoy the same hobbies, our curated friendship and chat WhatsApp groups bring together welcoming members from over 50 countries.
+          </p>
+          <ul class="text-image-list">
+            <li>Interest-based rooms for books, anime, fitness, art, and study</li>
+            <li>Active daily conversations across multiple time zones</li>
+            <li>Direct invite links with no sign-up or fees required</li>
+          </ul>
+          <a href="#groups-list" class="btn btn--primary">Find Your Group →</a>
+        </div>
+        <div class="text-image-media">
+          <img
+            src="https://walinks.github.io/img/og-friendship-groups.png"
+            alt="Global friends chatting together in Friendship & Chat WhatsApp groups"
+            loading="lazy"
+          />
+        </div>
       </div>
     </div>
   </section>

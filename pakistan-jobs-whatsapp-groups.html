@@ -28,6 +28,11 @@
   <meta property="og:title"       content="Pakistan Jobs WhatsApp Groups — Government &amp; Private Job Alerts" />
   <meta property="og:description" content="Join Pakistan jobs WhatsApp groups for government vacancies, private-sector openings and daily job alerts. Browse, search and join with one tap." />
   <meta property="og:site_name"   content="WALink Generator" />
+  <meta property="og:image"       content="https://walinks.github.io/images/pak-jobs-og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt"   content="Pakistan Jobs WhatsApp Groups — government and private job alerts" />
+  <meta property="og:locale"      content="en_PK" />
 
   <!-- ── Twitter Card ── -->
   <meta name="twitter:card"        content="summary" />
@@ -52,6 +57,7 @@
     .groups-hero {
       background: linear-gradient(125deg, #0D2E24 0%, #1A4A3A 100%);
       color: white;
+      padding: 110px 0 56px; /* reduced hero height */
     }
     .groups-hero .hero-title,
     .groups-hero .hero-desc {
@@ -59,6 +65,26 @@
     }
     .groups-hero .hero-desc {
       color: rgba(255,255,255,0.85);
+    }
+    /* Compact hero adjustments */
+    .groups-hero .hero-badge {
+      margin-bottom: 16px;
+    }
+    .groups-hero .hero-title {
+      font-size: clamp(1.9rem, 3.8vw, 2.9rem);
+      margin-bottom: 14px;
+    }
+    .groups-hero .hero-desc {
+      font-size: 1rem;
+      max-width: 540px;
+      margin-bottom: 24px;
+    }
+    .groups-hero .hero-actions {
+      gap: 10px;
+    }
+    .groups-hero .btn--lg {
+      padding: 13px 26px;
+      font-size: .98rem;
     }
     .group-category-title {
       font-family: var(--font-display);
@@ -165,8 +191,51 @@
       .groups-grid {
         grid-template-columns: 1fr;
       }
+      .groups-hero {
+        padding: 100px 0 40px;
+      }
+      .groups-hero .hero-title {
+        font-size: 1.7rem;
+      }
     }
   </style>
+
+  <!-- ── Schema: WebPage + CollectionPage ── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": "https://walinks.github.io/pakistan-jobs-whatsapp-groups#webpage",
+    "url": "https://walinks.github.io/pakistan-jobs-whatsapp-groups",
+    "name": "Pakistan Jobs WhatsApp Groups — Government & Private Job Alerts",
+    "description": "Join Pakistan jobs WhatsApp groups for government vacancies, private-sector openings and daily job alerts. Browse, search and join with one tap.",
+    "inLanguage": "en-PK",
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://walinks.github.io/#website",
+      "url": "https://walinks.github.io/",
+      "name": "WALink Generator",
+      "publisher": {
+        "@type": "Organization",
+        "name": "WALink Generator",
+        "url": "https://walinks.github.io/"
+      }
+    },
+    "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://walinks.github.io/images/pak-jobs-og.png",
+      "width": 1200,
+      "height": 630
+    },
+    "breadcrumb": {
+      "@id": "https://walinks.github.io/pakistan-jobs-whatsapp-groups#breadcrumb"
+    },
+    "mainEntity": {
+      "@id": "https://walinks.github.io/pakistan-jobs-whatsapp-groups#groups"
+    }
+  }
+  </script>
+  
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -232,13 +301,14 @@
 
 <main id="main-content">
 
+  <!-- ── COMPACT HERO SECTION ── -->
   <section class="hero groups-hero" aria-labelledby="page-title">
     <div class="container">
       <div class="hero-inner">
         <div class="hero-content">
           <div class="hero-badge" role="note"><span class="hero-badge-dot"></span>🇵🇰 24 groups listed</div>
           <h1 class="hero-title" id="page-title">Pakistan Jobs <span class="accent">WhatsApp Groups</span><br/>Government notices, private vacancies and daily alerts</h1>
-          <p class="hero-desc">Job ads in Pakistan are scattered across newspapers, department websites and social media. WhatsApp groups pull a lot of that into one chat, so you can see new openings, last dates and test announcements without checking a dozen sources. The groups below are sorted in one list — search by name to find provincial, federal or city-focused communities.</p>
+          <p class="hero-desc">Job ads in Pakistan are scattered across newspapers, department websites and social media. WhatsApp groups pull a lot of that into one chat, so you can see new openings, last dates and test announcements without checking a dozen sources.</p>
           <div class="hero-actions">
             <a href="#groups-list" class="btn btn--primary btn--lg">Browse Groups</a>
             <a href="/whatsapp-groups" class="btn btn--outline btn--lg">All Categories</a>
@@ -246,8 +316,9 @@
         </div>
       </div>
     </div>
-  </section>
+  </section> 
 
+  <!-- ── GROUPS LIST ── -->
   <section class="section" id="groups-list" aria-labelledby="groups-title">
     <div class="container">
       <div class="section-header section-header--center" data-reveal>
@@ -263,36 +334,218 @@
     </div>
   </section>
 
-  <section class="section section--tinted" aria-labelledby="tips-title">
+  <!-- ── NEW: HOW TO USE WHATSAPP GROUPS FOR JOB HUNTING ── -->
+  <section class="section section--alt" aria-labelledby="how-to-title">
+    <div class="container">
+      <div class="section-header section-header--center" data-reveal>
+        <p class="section-label">Step by step</p>
+        <h2 class="section-title" id="how-to-title">How to Use WhatsApp Groups for Job Hunting</h2>
+        <p class="section-subtitle">A simple routine that helps you spot real openings and avoid wasting time on dead links.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card" data-reveal>
+          <div class="step-number">1</div>
+          <h3 class="step-title">Pick 2–3 relevant groups</h3>
+          <p class="step-desc">Don't join every group at once. Choose a couple that match your city, degree or trade so the messages stay useful.</p>
+        </div>
+        <div class="step-card" data-reveal data-reveal-delay="1">
+          <div class="step-number">2</div>
+          <h3 class="step-title">Mute notifications</h3>
+          <p class="step-desc">Busy groups can send hundreds of messages a day. Mute them and check once in the morning and once at night.</p>
+        </div>
+        <div class="step-card" data-reveal data-reveal-delay="2">
+          <div class="step-number">3</div>
+          <h3 class="step-title">Save promising posts</h3>
+          <p class="step-desc">Star or forward the ads you like to your own chat. Note the last date and the official website before you forget.</p>
+        </div>
+        <div class="step-card" data-reveal data-reveal-delay="3">
+          <div class="step-number">4</div>
+          <h3 class="step-title">Verify before applying</h3>
+          <p class="step-desc">Open the department's official site or advertisement PDF. Only apply through the proper channel — never through a random chat link.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── NEW: TOP JOB SECTORS IN PAKISTAN ── -->
+  <section class="section" aria-labelledby="sectors-title">
+    <div class="container">
+      <div class="section-header section-header--center" data-reveal>
+        <p class="section-label">Where the jobs are</p>
+        <h2 class="section-title" id="sectors-title">Top Job Sectors in Pakistan</h2>
+        <p class="section-subtitle">These are the fields most frequently posted in Pakistan jobs WhatsApp groups.</p>
+      </div>
+      <div class="features-grid">
+        <div class="card feature-card" data-reveal>
+          <div class="feature-icon">🏛️</div>
+          <h3 class="feature-title">Government &amp; Public Sector</h3>
+          <p class="feature-desc">Federal, provincial and district departments regularly advertise posts through FPSC, PPSC, NTS and other testing services. Groups share notifications, roll number slips and result updates.</p>
+        </div>
+        <div class="card feature-card" data-reveal data-reveal-delay="1">
+          <div class="feature-icon">🏦</div>
+          <h3 class="feature-title">Banking &amp; Finance</h3>
+          <p class="feature-desc">Commercial banks, microfinance institutions and insurance companies post management trainee, cash officer and relationship manager roles throughout the year.</p>
+        </div>
+        <div class="card feature-card" data-reveal data-reveal-delay="2">
+          <div class="feature-icon">💻</div>
+          <h3 class="feature-title">IT &amp; Software</h3>
+          <p class="feature-desc">Lahore, Karachi and Islamabad have active tech communities. Groups often share remote, freelance and on-site developer, designer and support jobs.</p>
+        </div>
+        <div class="card feature-card" data-reveal>
+          <div class="feature-icon">🏫</div>
+          <h3 class="feature-title">Education &amp; Teaching</h3>
+          <p class="feature-desc">Schools, colleges and universities advertise teaching, admin and lab assistant positions. Groups also share admissions and scholarship alerts.</p>
+        </div>
+        <div class="card feature-card" data-reveal data-reveal-delay="1">
+          <div class="feature-icon">🏥</div>
+          <h3 class="feature-title">Healthcare</h3>
+          <p class="feature-desc">Hospitals, clinics and pharmacies post doctor, nurse, technician and receptionist vacancies. Some groups focus on health-department government jobs.</p>
+        </div>
+        <div class="card feature-card" data-reveal data-reveal-delay="2">
+          <div class="feature-icon">🏗️</div>
+          <h3 class="feature-title">Engineering &amp; Construction</h3>
+          <p class="feature-desc">Civil, electrical and mechanical engineering roles appear regularly, especially for CPEC-related projects, contractors and construction firms.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+   <!-- ── IMAGE + TEXT SECTION ── -->
+  <section class="section" aria-labelledby="why-join-title">
+    <div class="container">
+      <div class="media-split" data-reveal>
+        <figure class="media-split-img">
+          <img
+            src="/images/pak-jobs-og.png"
+            alt="Person using WhatsApp on a smartphone to browse job opportunities in Pakistan"
+            width="800"
+            height="600"
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
+        <div class="media-split-text">
+          <p class="section-label">Why join?</p>
+          <h2 class="section-title" id="why-join-title">Get job alerts straight to your phone</h2>
+          <p>Instead of refreshing five different websites every morning, join a WhatsApp group and let the alerts come to you. Group members share government notifications, private-sector openings, internship calls and test/interview updates as they happen.</p>
+          <ul class="media-split-list">
+            <li><strong>Instant delivery:</strong> New vacancies land in your chat within minutes of being posted.</li>
+            <li><strong>One-tap join:</strong> No signup forms, no email — just tap the invite link and you're in.</li>
+            <li><strong>City &amp; department focused:</strong> Pick groups that match your province, city or field.</li>
+            <li><strong>Free forever:</strong> Genuine job groups never ask you to pay to join or apply.</li>
+          </ul>
+          <div class="media-split-actions">
+            <a href="#groups-list" class="btn btn--primary">Browse Job Groups →</a>
+            <a href="/jobs-whatsapp-groups" class="btn btn--outline">General Jobs Groups</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── NEW: SEO CONTENT SECTION ── -->
+  <section class="section section--tinted" aria-labelledby="seo-content-title">
+    <div class="container">
+      <div class="section-header section-header--center" data-reveal>
+        <p class="section-label">More about Pakistan jobs</p>
+        <h2 class="section-title" id="seo-content-title">Finding Government &amp; Private Jobs in Pakistan</h2>
+      </div>
+      <div class="seo-grid">
+        <div class="seo-block" data-reveal>
+          <h3>Government jobs in Pakistan</h3>
+          <p>Government vacancies are advertised through official gazettes, department websites and testing agencies like FPSC, PPSC, NTS, CTS, PTS and OTS. WhatsApp groups are useful because members often share the advertisement image, closing date and test date in one message. Always download the original advertisement and apply through the official portal.</p>
+          <p>Popular government employers include federal ministries, provincial departments, Pakistan Army, Police, WAPDA, NADRA, FIA and local government bodies. Each has its own recruitment process, so read the eligibility criteria carefully before paying any application fee.</p>
+        </div>
+        <div class="seo-block" data-reveal data-reveal-delay="1">
+          <h3>Private-sector jobs</h3>
+          <p>Private companies usually post openings on job boards, LinkedIn and their own career pages. WhatsApp groups fill the gap by sharing urgent hiring updates, walk-in interviews and small-business openings that may not appear on big job sites. You will often see ads for sales officers, accountants, receptionists, drivers, technicians and call-centre staff.</p>
+          <p>Before applying, check the company's reputation and never send money for a "training fee" or "security deposit". Legitimate employers do not ask for payment through WhatsApp.</p>
+        </div>
+        <div class="seo-block" data-reveal>
+          <h3>City and province focus</h3>
+          <p>Job markets differ by city. Karachi has more openings in trade, port logistics and banking; Lahore has education, IT and manufacturing; Islamabad has government, NGOs and tech; and smaller cities often see teaching, health and local government jobs. Joining groups that focus on your city or province reduces noise and helps you act faster.</p>
+        </div>
+        <div class="seo-block" data-reveal data-reveal-delay="1">
+          <h3>How to avoid job scams</h3>
+          <p>Scammers often promise "guaranteed selection" or ask for a fee to "confirm" your seat. Real recruiters never ask for money via WhatsApp. Be cautious if a group admin pressures you to pay quickly, asks for your CNIC photo or promises a job without any test or interview. Report suspicious links and leave the group.</p>
+          <p>Also check that the invite link opens a genuine WhatsApp group and not a fake website asking for your phone number and OTP.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TIPS BEFORE YOU JOIN ── -->
+  <section class="section" aria-labelledby="tips-title">
     <div class="container">
       <div class="section-header section-header--center" data-reveal>
         <p class="section-label">Good to know</p>
         <h2 class="section-title" id="tips-title">Tips before you join</h2>
       </div>
-      <div class="features-grid"><div class="card feature-card" data-reveal><div class="feature-icon">🔎</div><h3 class="feature-title">Check the source</h3><p class="feature-desc">Treat a group post as a pointer. Open the official advertisement or department site before you apply.</p></div><div class="card feature-card" data-reveal><div class="feature-icon">🚫</div><h3 class="feature-title">Never pay to apply</h3><p class="feature-desc">Genuine government posts do not ask for fees through chat. Be wary of anyone who asks for money or a CNIC photo.</p></div><div class="card feature-card" data-reveal><div class="feature-icon">🔔</div><h3 class="feature-title">Mute and check daily</h3><p class="feature-desc">Busy groups get hundreds of messages. Mute notifications and scan once or twice a day for closing dates.</p></div></div>
+      <div class="features-grid">
+        <div class="card feature-card" data-reveal>
+          <div class="feature-icon">🔎</div>
+          <h3 class="feature-title">Check the source</h3>
+          <p class="feature-desc">Treat a group post as a pointer. Open the official advertisement or department site before you apply.</p>
+        </div>
+        <div class="card feature-card" data-reveal data-reveal-delay="1">
+          <div class="feature-icon">🚫</div>
+          <h3 class="feature-title">Never pay to apply</h3>
+          <p class="feature-desc">Genuine government posts do not ask for fees through chat. Be wary of anyone who asks for money or a CNIC photo.</p>
+        </div>
+        <div class="card feature-card" data-reveal data-reveal-delay="2">
+          <div class="feature-icon">🔔</div>
+          <h3 class="feature-title">Mute and check daily</h3>
+          <p class="feature-desc">Busy groups get hundreds of messages. Mute notifications and scan once or twice a day for closing dates.</p>
+        </div>
+      </div>
     </div>
   </section>
 
+  <!-- ── FAQ ── -->
   <section class="section section--alt" id="faq" aria-labelledby="faq-title">
     <div class="container">
       <div class="section-header section-header--center" data-reveal>
         <p class="section-label">FAQs</p>
         <h2 class="section-title" id="faq-title">Frequently Asked Questions</h2>
       </div>
-      <div class="faq-list" style="max-width:860px;margin:0 auto;"><div class="faq-item"><button class="faq-q" aria-expanded="false">Are these Pakistan jobs groups free to join?<span class="faq-icon">+</span></button><div class="faq-a"><p>Yes. Every invite link here opens a normal WhatsApp group. You should never need to pay to join.</p></div></div><div class="faq-item"><button class="faq-q" aria-expanded="false">Why does a link say it is full or invalid?<span class="faq-icon">+</span></button><div class="faq-a"><p>WhatsApp groups have a member limit and admins can reset invite links at any time. If one fails, try another group from the list.</p></div></div><div class="faq-item"><button class="faq-q" aria-expanded="false">Are the vacancies in these groups verified?<span class="faq-icon">+</span></button><div class="faq-a"><p>Members and admins post the ads, and we do not verify each one. Always confirm on the official source before applying.</p></div></div></div>
+      <div class="faq-list" style="max-width:860px;margin:0 auto;">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Are these Pakistan jobs groups free to join?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Yes. Every invite link here opens a normal WhatsApp group. You should never need to pay to join.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Why does a link say it is full or invalid?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>WhatsApp groups have a member limit and admins can reset invite links at any time. If one fails, try another group from the list.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Are the vacancies in these groups verified?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Members and admins post the ads, and we do not verify each one. Always confirm on the official source before applying.</p></div>
+        </div>
+      </div>
     </div>
   </section>
 
+  <!-- ── RELATED CATEGORIES ── -->
   <section class="section" aria-labelledby="related-title">
     <div class="container">
       <div class="section-header section-header--center" data-reveal>
         <p class="section-label">Keep exploring</p>
         <h2 class="section-title" id="related-title">More WhatsApp Group Categories</h2>
       </div>
-      <div class="related-groups" data-reveal><a href="/jobs-whatsapp-groups"><span>General Jobs</span><small>Alerts across Pakistan, the Gulf and online</small></a><a href="/uae-gulf-jobs-whatsapp-groups"><span>UAE &amp; Gulf Jobs</span><small>Dubai and Gulf hiring communities</small></a><a href="/online-earning-whatsapp-groups"><span>Online Earning</span><small>Freelancing and remote-work groups</small></a><a href="/movies-web-series-whatsapp-groups"><span>Movies &amp; Web Series</span><small>Film and series discussion groups</small></a><a href="/netflix-web-series-whatsapp-groups"><span>Netflix &amp; Web Series</span><small>OTT and binge-watch chat groups</small></a><a href="/entertainment-funny-whatsapp-groups"><span>Entertainment &amp; Funny</span><small>Memes, jokes and light-hearted fun</small></a><a href="/funny-memes-whatsapp-groups"><span>Funny &amp; Memes</span><small>Daily memes and humour groups</small></a><a href="/friendship-whatsapp-groups"><span>Friendship &amp; Chat</span><small>Meet people and practise languages</small></a></div>
+      <div class="related-groups" data-reveal>
+        <a href="/jobs-whatsapp-groups"><span>General Jobs</span><small>Alerts across Pakistan, the Gulf and online</small></a>
+        <a href="/uae-gulf-jobs-whatsapp-groups"><span>UAE &amp; Gulf Jobs</span><small>Dubai and Gulf hiring communities</small></a>
+        <a href="/online-earning-whatsapp-groups"><span>Online Earning</span><small>Freelancing and remote-work groups</small></a>
+        <a href="/movies-web-series-whatsapp-groups"><span>Movies &amp; Web Series</span><small>Film and series discussion groups</small></a>
+        <a href="/netflix-web-series-whatsapp-groups"><span>Netflix &amp; Web Series</span><small>OTT and binge-watch chat groups</small></a>
+        <a href="/entertainment-funny-whatsapp-groups"><span>Entertainment &amp; Funny</span><small>Memes, jokes and light-hearted fun</small></a>
+        <a href="/funny-memes-whatsapp-groups"><span>Funny &amp; Memes</span><small>Daily memes and humour groups</small></a>
+        <a href="/friendship-whatsapp-groups"><span>Friendship &amp; Chat</span><small>Meet people and practise languages</small></a>
+      </div>
     </div>
   </section>
 
+  <!-- ── CTA BANNER ── -->
   <section class="section">
     <div class="container">
       <div class="cta-banner" data-reveal>

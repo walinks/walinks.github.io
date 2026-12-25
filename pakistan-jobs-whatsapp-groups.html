@@ -201,6 +201,7 @@
   </style>
 
   <!-- ── Schema: WebPage + CollectionPage ── -->
+    <!-- ── Schema: CollectionPage ── -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -217,6 +218,7 @@
       "name": "WALink Generator",
       "publisher": {
         "@type": "Organization",
+        "@id": "https://walinks.github.io/#organization",
         "name": "WALink Generator",
         "url": "https://walinks.github.io/"
       }
@@ -235,64 +237,118 @@
     }
   }
   </script>
-  
+
+  <!-- ── Schema: BreadcrumbList ── -->
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://walinks.github.io/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "WhatsApp Groups",
-      "item": "https://walinks.github.io/whatsapp-groups"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Pakistan Jobs WhatsApp Groups",
-      "item": "https://walinks.github.io/pakistan-jobs-whatsapp-groups"
-    }
-  ]
-}
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": "https://walinks.github.io/pakistan-jobs-whatsapp-groups#breadcrumb",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://walinks.github.io/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "WhatsApp Groups",
+        "item": "https://walinks.github.io/whatsapp-groups"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Pakistan Jobs WhatsApp Groups",
+        "item": "https://walinks.github.io/pakistan-jobs-whatsapp-groups"
+      }
+    ]
+  }
   </script>
+
+  <!-- ── Schema: ItemList ── -->
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Are these Pakistan jobs groups free to join?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Every invite link here opens a normal WhatsApp group. You should never need to pay to join."
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "@id": "https://walinks.github.io/pakistan-jobs-whatsapp-groups#groups",
+    "name": "Pakistan Jobs WhatsApp Groups",
+    "description": "A curated list of Pakistan jobs WhatsApp groups for government and private-sector job alerts.",
+    "numberOfItems": 24,
+    "itemListOrder": "https://schema.org/ItemListOrderAscending",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Pakistan Govt Jobs WhatsApp Group",
+        "url": "https://walinks.github.io/pakistan-jobs-whatsapp-groups#groups"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Pakistan Private Jobs WhatsApp Group",
+        "url": "https://walinks.github.io/pakistan-jobs-whatsapp-groups#groups"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Daily Jobs Alert Pakistan WhatsApp Group",
+        "url": "https://walinks.github.io/pakistan-jobs-whatsapp-groups#groups"
       }
-    },
-    {
-      "@type": "Question",
-      "name": "Why does a link say it is full or invalid?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "WhatsApp groups have a member limit and admins can reset invite links at any time. If one fails, try another group from the list."
+    ]
+  }
+  </script>
+
+  <!-- ── Schema: FAQPage ── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://walinks.github.io/pakistan-jobs-whatsapp-groups#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Are these Pakistan jobs groups free to join?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Every invite link here opens a normal WhatsApp group. You should never need to pay to join."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why does a link say it is full or invalid?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "WhatsApp groups have a member limit and admins can reset invite links at any time. If one fails, try another group from the list."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are the vacancies in these groups verified?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Members and admins post the ads, and we do not verify each one. Always confirm on the official source before applying."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I find government jobs in Pakistan through WhatsApp?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Join Pakistan jobs WhatsApp groups that focus on government vacancies. Members share FPSC, PPSC, NTS and department advertisements. Always verify the advertisement on the official website before applying."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I get private-sector job alerts in Pakistan on WhatsApp?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Many Pakistan jobs WhatsApp groups share private-sector openings for banking, IT, education, healthcare and construction. Treat group posts as leads and confirm details with the employer."
+        }
       }
-    },
-    {
-      "@type": "Question",
-      "name": "Are the vacancies in these groups verified?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Members and admins post the ads, and we do not verify each one. Always confirm on the official source before applying."
-      }
-    }
-  ]
-}
+    ]
+  }
   </script>
 </head>
 <body>

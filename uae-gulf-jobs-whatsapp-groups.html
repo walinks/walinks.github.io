@@ -28,11 +28,18 @@
   <meta property="og:title"       content="UAE &amp; Gulf Jobs WhatsApp Groups — Dubai Vacancy Alerts" />
   <meta property="og:description" content="Find UAE and Gulf jobs WhatsApp groups for Dubai vacancies, driver, nursing and IT roles. Browse the list and join active communities instantly." />
   <meta property="og:site_name"   content="WALink Generator" />
+  <meta property="og:image"       content="https://walinks.github.io/img/uae-gulf-jobs-og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt"   content="UAE and Gulf Jobs WhatsApp Groups — Dubai vacancy alerts" />
+  <meta property="og:locale"      content="en_AE" />
 
   <!-- ── Twitter Card ── -->
-  <meta name="twitter:card"        content="summary" />
+  <meta name="twitter:card"        content="summary_large_image" />
   <meta name="twitter:title"       content="UAE &amp; Gulf Jobs WhatsApp Groups — Dubai Vacancy Alerts" />
   <meta name="twitter:description" content="Find UAE and Gulf jobs WhatsApp groups for Dubai vacancies, driver, nursing and IT roles. Browse the list and join active communities instantly." />
+  <meta name="twitter:image"       content="https://walinks.github.io/img/uae-gulf-jobs-og.png" />
+  <meta name="twitter:image:alt"   content="UAE and Gulf Jobs WhatsApp Groups — Dubai vacancy alerts" />
 
   <!-- ── Favicon ── -->
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
@@ -52,6 +59,7 @@
     .groups-hero {
       background: linear-gradient(125deg, #0D2E24 0%, #1A4A3A 100%);
       color: white;
+      padding: 100px 0 44px; /* shorter hero */
     }
     .groups-hero .hero-title,
     .groups-hero .hero-desc {
@@ -59,6 +67,28 @@
     }
     .groups-hero .hero-desc {
       color: rgba(255,255,255,0.85);
+    }
+    /* Compact hero adjustments */
+    .groups-hero .hero-badge {
+      margin-bottom: 14px;
+    }
+    .groups-hero .hero-title {
+      font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+      margin-bottom: 12px;
+      line-height: 1.2;
+    }
+    .groups-hero .hero-desc {
+      font-size: .96rem;
+      max-width: 540px;
+      margin-bottom: 20px;
+      line-height: 1.65;
+    }
+    .groups-hero .hero-actions {
+      gap: 10px;
+    }
+    .groups-hero .btn--lg {
+      padding: 12px 24px;
+      font-size: .95rem;
     }
     .group-category-title {
       font-family: var(--font-display);
@@ -165,65 +195,166 @@
       .groups-grid {
         grid-template-columns: 1fr;
       }
+      .groups-hero {
+        padding: 92px 0 32px;
+      }
+      .groups-hero .hero-title {
+        font-size: 1.6rem;
+      }
+      .groups-hero .hero-desc {
+        font-size: .9rem;
+      }
     }
   </style>
+
+  <!-- ── Schema: CollectionPage ── -->
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://walinks.github.io/"
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": "https://walinks.github.io/uae-gulf-jobs-whatsapp-groups#webpage",
+    "url": "https://walinks.github.io/uae-gulf-jobs-whatsapp-groups",
+    "name": "UAE & Gulf Jobs WhatsApp Groups — Dubai Vacancy Alerts",
+    "description": "Find UAE and Gulf jobs WhatsApp groups for Dubai vacancies, driver, nursing and IT roles. Browse the list and join active communities instantly.",
+    "inLanguage": "en-AE",
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://walinks.github.io/#website",
+      "url": "https://walinks.github.io/",
+      "name": "WALink Generator",
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://walinks.github.io/#organization",
+        "name": "WALink Generator",
+        "url": "https://walinks.github.io/"
+      }
     },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "WhatsApp Groups",
-      "item": "https://walinks.github.io/whatsapp-groups"
+    "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://walinks.github.io/img/uae-gulf-jobs-og.png",
+      "width": 1200,
+      "height": 630
     },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "UAE & Gulf Jobs WhatsApp Groups",
-      "item": "https://walinks.github.io/uae-gulf-jobs-whatsapp-groups"
+    "breadcrumb": {
+      "@id": "https://walinks.github.io/uae-gulf-jobs-whatsapp-groups#breadcrumb"
+    },
+    "mainEntity": {
+      "@id": "https://walinks.github.io/uae-gulf-jobs-whatsapp-groups#groups"
     }
-  ]
-}
+  }
   </script>
+
+  <!-- ── Schema: BreadcrumbList ── -->
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Can I find work in Dubai through these groups?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "They are a place to spot openings and ask questions. Hiring decisions and visas are handled by employers, so follow each company's official process."
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": "https://walinks.github.io/uae-gulf-jobs-whatsapp-groups#breadcrumb",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://walinks.github.io/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "WhatsApp Groups",
+        "item": "https://walinks.github.io/whatsapp-groups"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "UAE & Gulf Jobs WhatsApp Groups",
+        "item": "https://walinks.github.io/uae-gulf-jobs-whatsapp-groups"
       }
-    },
-    {
-      "@type": "Question",
-      "name": "Are Gulf job groups safe?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most members are job-seekers, but scams exist. Never pay for a job offer and be cautious with unknown recruiters who message you privately."
+    ]
+  }
+  </script>
+
+  <!-- ── Schema: ItemList ── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "@id": "https://walinks.github.io/uae-gulf-jobs-whatsapp-groups#groups",
+    "name": "UAE & Gulf Jobs WhatsApp Groups",
+    "description": "A curated list of UAE and Gulf jobs WhatsApp groups for Dubai vacancies, driver, nursing, IT and other roles.",
+    "numberOfItems": 11,
+    "itemListOrder": "https://schema.org/ItemListOrderAscending",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "UAE Jobs WhatsApp Group",
+        "url": "https://walinks.github.io/uae-gulf-jobs-whatsapp-groups#groups"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Dubai Jobs WhatsApp Group",
+        "url": "https://walinks.github.io/uae-gulf-jobs-whatsapp-groups#groups"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Gulf Jobs WhatsApp Group",
+        "url": "https://walinks.github.io/uae-gulf-jobs-whatsapp-groups#groups"
       }
-    },
-    {
-      "@type": "Question",
-      "name": "Why is a group link not working?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Invite links can expire or reach the member limit. Try the next group on the list."
+    ]
+  }
+  </script>
+
+  <!-- ── Schema: FAQPage ── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://walinks.github.io/uae-gulf-jobs-whatsapp-groups#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can I find work in Dubai through these groups?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "They are a place to spot openings and ask questions. Hiring decisions and visas are handled by employers, so follow each company's official process."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are Gulf job groups safe?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Most members are job-seekers, but scams exist. Never pay for a job offer and be cautious with unknown recruiters who message you privately."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why is a group link not working?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Invite links can expire or reach the member limit. Try the next group on the list."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I find UAE jobs on WhatsApp?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Join UAE and Gulf jobs WhatsApp groups focused on your role or city. Members share Dubai, Abu Dhabi and Sharjah vacancies for drivers, nurses, IT staff and other roles. Always confirm details with the employer's official channel."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do Gulf jobs WhatsApp groups charge a fee?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Joining a WhatsApp group is free. Real employers and recruiters do not charge candidates for job offers. Be wary of anyone asking for payment through chat."
+        }
       }
-    }
-  ]
-}
+    ]
+  }
   </script>
 </head>
 <body>
@@ -232,13 +363,14 @@
 
 <main id="main-content">
 
+  <!-- ── COMPACT HERO SECTION ── -->
   <section class="hero groups-hero" aria-labelledby="page-title">
     <div class="container">
       <div class="hero-inner">
         <div class="hero-content">
           <div class="hero-badge" role="note"><span class="hero-badge-dot"></span>🇦🇪 11 groups listed</div>
           <h1 class="hero-title" id="page-title">UAE &amp; Gulf Jobs <span class="accent">WhatsApp Groups</span><br/>Dubai and Gulf vacancy communities in one list</h1>
-          <p class="hero-desc">Hiring in the Gulf moves quickly, and many recruiters and job-seekers share openings directly in chat groups. This page collects communities focused on UAE and Gulf work, including general vacancy groups and role-specific ones such as software, nursing and cyber security. Use the search box to narrow the list to the role or city you care about.</p>
+          <p class="hero-desc">Hiring in the Gulf moves quickly, and many recruiters and job-seekers share openings directly in chat groups. This page collects communities focused on UAE and Gulf work, including general vacancy groups and role-specific ones such as software, nursing and cyber security.</p>
           <div class="hero-actions">
             <a href="#groups-list" class="btn btn--primary btn--lg">Browse Groups</a>
             <a href="/whatsapp-groups" class="btn btn--outline btn--lg">All Categories</a>
@@ -248,6 +380,7 @@
     </div>
   </section>
 
+  <!-- ── GROUPS LIST ── -->
   <section class="section" id="groups-list" aria-labelledby="groups-title">
     <div class="container">
       <div class="section-header section-header--center" data-reveal>
@@ -263,36 +396,226 @@
     </div>
   </section>
 
-  <section class="section section--tinted" aria-labelledby="tips-title">
+  <!-- ── NEW: HOW TO USE WHATSAPP GROUPS FOR GULF JOB HUNTING ── -->
+  <section class="section section--alt" aria-labelledby="how-to-title">
+    <div class="container">
+      <div class="section-header section-header--center" data-reveal>
+        <p class="section-label">Step by step</p>
+        <h2 class="section-title" id="how-to-title">How to Use WhatsApp Groups for Gulf Job Hunting</h2>
+        <p class="section-subtitle">A simple routine that helps you spot real openings in Dubai, Abu Dhabi and across the Gulf.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card" data-reveal>
+          <div class="step-number">1</div>
+          <h3 class="step-title">Pick role-specific groups</h3>
+          <p class="step-desc">Join groups that match your trade — driving, nursing, IT, construction or hospitality — so messages stay relevant.</p>
+        </div>
+        <div class="step-card" data-reveal data-reveal-delay="1">
+          <div class="step-number">2</div>
+          <h3 class="step-title">Mute and check daily</h3>
+          <p class="step-desc">Gulf job groups move fast. Mute notifications and scan once in the morning and once at night for fresh posts.</p>
+        </div>
+        <div class="step-card" data-reveal data-reveal-delay="2">
+          <div class="step-number">3</div>
+          <h3 class="step-title">Save promising leads</h3>
+          <p class="step-desc">Forward ads you like to your own chat. Note the company name, role, salary range and contact details.</p>
+        </div>
+        <div class="step-card" data-reveal data-reveal-delay="3">
+          <div class="step-number">4</div>
+          <h3 class="step-title">Apply through official channels</h3>
+          <p class="step-desc">Use the company's career page or a verified recruiter. Never pay for a job offer or share passport copies in a public group.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── NEW: TOP JOB SECTORS IN UAE & GULF ── -->
+  <section class="section" aria-labelledby="sectors-title">
+    <div class="container">
+      <div class="section-header section-header--center" data-reveal>
+        <p class="section-label">Where the jobs are</p>
+        <h2 class="section-title" id="sectors-title">Top Job Sectors in UAE &amp; the Gulf</h2>
+        <p class="section-subtitle">These are the fields most frequently posted in UAE and Gulf jobs WhatsApp groups.</p>
+      </div>
+      <div class="features-grid">
+        <div class="card feature-card" data-reveal>
+          <div class="feature-icon">🏗️</div>
+          <h3 class="feature-title">Construction &amp; Engineering</h3>
+          <p class="feature-desc">Dubai, Abu Dhabi and Doha regularly hire civil engineers, site supervisors, electricians, welders and project managers for large infrastructure projects.</p>
+        </div>
+        <div class="card feature-card" data-reveal data-reveal-delay="1">
+          <div class="feature-icon">🏥</div>
+          <h3 class="feature-title">Healthcare &amp; Nursing</h3>
+          <p class="feature-desc">Hospitals and clinics across the UAE and Saudi Arabia post doctor, nurse, pharmacist and lab technician roles. Licensing bodies like DHA and HAAD are often required.</p>
+        </div>
+        <div class="card feature-card" data-reveal data-reveal-delay="2">
+          <div class="feature-icon">💻</div>
+          <h3 class="feature-title">IT &amp; Software</h3>
+          <p class="feature-desc">Dubai's tech hub, free zones and startups hire developers, cybersecurity analysts, cloud engineers and support staff, often with remote or hybrid options.</p>
+        </div>
+        <div class="card feature-card" data-reveal>
+          <div class="feature-icon">🚗</div>
+          <h3 class="feature-title">Drivers &amp; Logistics</h3>
+          <p class="feature-desc">Delivery companies, transport firms and warehouses post driver, dispatcher and warehouse assistant roles. A valid UAE or Gulf licence is usually required.</p>
+        </div>
+        <div class="card feature-card" data-reveal data-reveal-delay="1">
+          <div class="feature-icon">🏨</div>
+          <h3 class="feature-title">Hospitality &amp; Tourism</h3>
+          <p class="feature-desc">Hotels, restaurants, airlines and tourism companies hire chefs, waiters, front-desk staff, housekeeping and customer-service agents year-round.</p>
+        </div>
+        <div class="card feature-card" data-reveal data-reveal-delay="2">
+          <div class="feature-icon">🏦</div>
+          <h3 class="feature-title">Banking &amp; Finance</h3>
+          <p class="feature-desc">Banks and fintech firms in Dubai and Abu Dhabi advertise relationship managers, compliance officers, accountants and analysts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── IMAGE + TEXT SECTION ── -->
+  <section class="section" aria-labelledby="why-join-title">
+    <div class="container">
+      <div class="media-split" data-reveal>
+        <figure class="media-split-img">
+          <img
+            src="/img/uae-gulf-jobs-og.png"
+            alt="Person using WhatsApp on a smartphone to browse UAE and Gulf job opportunities"
+            width="800"
+            height="600"
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
+        <div class="media-split-text">
+          <p class="section-label">Why join?</p>
+          <h2 class="section-title" id="why-join-title">Get Gulf job alerts straight to your phone</h2>
+          <p>Instead of refreshing job boards and company career pages every morning, join a UAE or Gulf jobs WhatsApp group and let the alerts come to you. Members share Dubai, Abu Dhabi, Sharjah and Doha openings as they happen.</p>
+          <ul class="media-split-list">
+            <li><strong>Instant delivery:</strong> New vacancies land in your chat within minutes of being posted.</li>
+            <li><strong>One-tap join:</strong> No signup forms, no email — just tap the invite link and you're in.</li>
+            <li><strong>Role &amp; city focused:</strong> Pick groups that match your trade, city or visa status.</li>
+            <li><strong>Free forever:</strong> Genuine job groups never ask you to pay to join or apply.</li>
+          </ul>
+          <div class="media-split-actions">
+            <a href="#groups-list" class="btn btn--primary">Browse Gulf Job Groups →</a>
+            <a href="/jobs-whatsapp-groups" class="btn btn--outline">General Jobs Groups</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── NEW: SEO CONTENT SECTION ── -->
+  <section class="section section--tinted" aria-labelledby="seo-content-title">
+    <div class="container">
+      <div class="section-header section-header--center" data-reveal>
+        <p class="section-label">More about Gulf jobs</p>
+        <h2 class="section-title" id="seo-content-title">Finding UAE &amp; Gulf Jobs Through WhatsApp</h2>
+      </div>
+      <div class="seo-grid">
+        <div class="seo-block" data-reveal>
+          <h3>Dubai and UAE job market</h3>
+          <p>Dubai remains one of the most active job markets in the Gulf, with openings across construction, hospitality, healthcare, IT, logistics and finance. Abu Dhabi, Sharjah, Ajman and Ras Al Khaimah also hire steadily. WhatsApp groups are useful because recruiters and job-seekers post urgent openings, walk-in interviews and salary details in real time.</p>
+          <p>Most UAE employers require a valid visa, Emirates ID and sometimes a attested degree. Always confirm job details on the company's official website or through a licensed recruiter.</p>
+        </div>
+        <div class="seo-block" data-reveal data-reveal-delay="1">
+          <h3>Other Gulf countries</h3>
+          <p>Saudi Arabia, Qatar, Kuwait, Bahrain and Oman also have active hiring markets. Saudi Arabia's Vision 2030 projects have created demand for engineers, project managers and healthcare staff. Qatar and Kuwait hire in construction, oil and gas, and education. Groups focused on these countries share vacancies that are not always listed on global job boards.</p>
+          <p>Visa rules, salary structures and required documents differ by country. Read the job ad carefully and verify the employer before sharing personal documents.</p>
+        </div>
+        <div class="seo-block" data-reveal>
+          <h3>Documents and visa basics</h3>
+          <p>Most Gulf employers ask for a passport copy, attested degree or trade certificate, experience letters and sometimes a police clearance certificate. Keep digital copies ready so you can apply quickly when a good opening appears. Never send originals or pay fees to an unknown recruiter.</p>
+        </div>
+        <div class="seo-block" data-reveal data-reveal-delay="1">
+          <h3>How to avoid Gulf job scams</h3>
+          <p>Scammers often promise "guaranteed visa" or "free accommodation" and ask for an advance fee. Real employers do not charge candidates for job offers. Be cautious if a recruiter pressures you to pay quickly, asks for your passport in a public group or offers a salary that seems too high for the role.</p>
+          <p>Also check that the invite link opens a genuine WhatsApp group and not a fake website asking for your phone number and OTP.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TIPS BEFORE YOU JOIN ── -->
+  <section class="section" aria-labelledby="tips-title">
     <div class="container">
       <div class="section-header section-header--center" data-reveal>
         <p class="section-label">Good to know</p>
         <h2 class="section-title" id="tips-title">Tips before you join</h2>
       </div>
-      <div class="features-grid"><div class="card feature-card" data-reveal><div class="feature-icon">🔎</div><h3 class="feature-title">Verify the employer</h3><p class="feature-desc">Look up the company and its licence before sharing documents. Real employers do not charge recruitment fees to candidates.</p></div><div class="card feature-card" data-reveal><div class="feature-icon">🚫</div><h3 class="feature-title">Keep documents private</h3><p class="feature-desc">Share passport or visa copies only with an employer you have verified, never in a public group.</p></div><div class="card feature-card" data-reveal><div class="feature-icon">🔔</div><h3 class="feature-title">Match the role</h3><p class="feature-desc">Join one or two groups for your trade rather than many, so important posts do not get buried.</p></div></div>
+      <div class="features-grid">
+        <div class="card feature-card" data-reveal>
+          <div class="feature-icon">🔎</div>
+          <h3 class="feature-title">Verify the employer</h3>
+          <p class="feature-desc">Look up the company and its licence before sharing documents. Real employers do not charge recruitment fees to candidates.</p>
+        </div>
+        <div class="card feature-card" data-reveal data-reveal-delay="1">
+          <div class="feature-icon">🚫</div>
+          <h3 class="feature-title">Keep documents private</h3>
+          <p class="feature-desc">Share passport or visa copies only with an employer you have verified, never in a public group.</p>
+        </div>
+        <div class="card feature-card" data-reveal data-reveal-delay="2">
+          <div class="feature-icon">🔔</div>
+          <h3 class="feature-title">Match the role</h3>
+          <p class="feature-desc">Join one or two groups for your trade rather than many, so important posts do not get buried.</p>
+        </div>
+      </div>
     </div>
   </section>
 
+  <!-- ── FAQ ── -->
   <section class="section section--alt" id="faq" aria-labelledby="faq-title">
     <div class="container">
       <div class="section-header section-header--center" data-reveal>
         <p class="section-label">FAQs</p>
         <h2 class="section-title" id="faq-title">Frequently Asked Questions</h2>
       </div>
-      <div class="faq-list" style="max-width:860px;margin:0 auto;"><div class="faq-item"><button class="faq-q" aria-expanded="false">Can I find work in Dubai through these groups?<span class="faq-icon">+</span></button><div class="faq-a"><p>They are a place to spot openings and ask questions. Hiring decisions and visas are handled by employers, so follow each company&#x27;s official process.</p></div></div><div class="faq-item"><button class="faq-q" aria-expanded="false">Are Gulf job groups safe?<span class="faq-icon">+</span></button><div class="faq-a"><p>Most members are job-seekers, but scams exist. Never pay for a job offer and be cautious with unknown recruiters who message you privately.</p></div></div><div class="faq-item"><button class="faq-q" aria-expanded="false">Why is a group link not working?<span class="faq-icon">+</span></button><div class="faq-a"><p>Invite links can expire or reach the member limit. Try the next group on the list.</p></div></div></div>
+      <div class="faq-list" style="max-width:860px;margin:0 auto;">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Can I find work in Dubai through these groups?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>They are a place to spot openings and ask questions. Hiring decisions and visas are handled by employers, so follow each company's official process.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Are Gulf job groups safe?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Most members are job-seekers, but scams exist. Never pay for a job offer and be cautious with unknown recruiters who message you privately.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Why is a group link not working?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Invite links can expire or reach the member limit. Try the next group on the list.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">How do I find UAE jobs on WhatsApp?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Join UAE and Gulf jobs WhatsApp groups focused on your role or city. Members share Dubai, Abu Dhabi and Sharjah vacancies for drivers, nurses, IT staff and other roles. Always confirm details with the employer's official channel.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Do Gulf jobs WhatsApp groups charge a fee?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>No. Joining a WhatsApp group is free. Real employers and recruiters do not charge candidates for job offers. Be wary of anyone asking for payment through chat.</p></div>
+        </div>
+      </div>
     </div>
   </section>
 
+  <!-- ── RELATED CATEGORIES ── -->
   <section class="section" aria-labelledby="related-title">
     <div class="container">
       <div class="section-header section-header--center" data-reveal>
         <p class="section-label">Keep exploring</p>
         <h2 class="section-title" id="related-title">More WhatsApp Group Categories</h2>
       </div>
-      <div class="related-groups" data-reveal><a href="/jobs-whatsapp-groups"><span>General Jobs</span><small>Alerts across Pakistan, the Gulf and online</small></a><a href="/pakistan-jobs-whatsapp-groups"><span>Pakistan Jobs</span><small>Government and private vacancy alerts</small></a><a href="/online-earning-whatsapp-groups"><span>Online Earning</span><small>Freelancing and remote-work groups</small></a><a href="/movies-web-series-whatsapp-groups"><span>Movies &amp; Web Series</span><small>Film and series discussion groups</small></a><a href="/netflix-web-series-whatsapp-groups"><span>Netflix &amp; Web Series</span><small>OTT and binge-watch chat groups</small></a><a href="/entertainment-funny-whatsapp-groups"><span>Entertainment &amp; Funny</span><small>Memes, jokes and light-hearted fun</small></a><a href="/funny-memes-whatsapp-groups"><span>Funny &amp; Memes</span><small>Daily memes and humour groups</small></a><a href="/friendship-whatsapp-groups"><span>Friendship &amp; Chat</span><small>Meet people and practise languages</small></a></div>
+      <div class="related-groups" data-reveal>
+        <a href="/jobs-whatsapp-groups"><span>General Jobs</span><small>Alerts across Pakistan, the Gulf and online</small></a>
+        <a href="/pakistan-jobs-whatsapp-groups"><span>Pakistan Jobs</span><small>Government and private vacancy alerts</small></a>
+        <a href="/online-earning-whatsapp-groups"><span>Online Earning</span><small>Freelancing and remote-work groups</small></a>
+        <a href="/movies-web-series-whatsapp-groups"><span>Movies &amp; Web Series</span><small>Film and series discussion groups</small></a>
+        <a href="/netflix-web-series-whatsapp-groups"><span>Netflix &amp; Web Series</span><small>OTT and binge-watch chat groups</small></a>
+        <a href="/entertainment-funny-whatsapp-groups"><span>Entertainment &amp; Funny</span><small>Memes, jokes and light-hearted fun</small></a>
+        <a href="/funny-memes-whatsapp-groups"><span>Funny &amp; Memes</span><small>Daily memes and humour groups</small></a>
+        <a href="/friendship-whatsapp-groups"><span>Friendship &amp; Chat</span><small>Meet people and practise languages</small></a>
+      </div>
     </div>
   </section>
 
+  <!-- ── CTA BANNER ── -->
   <section class="section">
     <div class="container">
       <div class="cta-banner" data-reveal>

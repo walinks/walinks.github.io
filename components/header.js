@@ -2,7 +2,7 @@
    Header Component
    ============================================ */
 
-const Header = (() => {
+const Header = (() => { 
   const NAV_LINKS = [
     { label: 'Generator',       href: '/#generator' },
     { label: 'Features',        href: '/#features'  },

@@ -355,22 +355,13 @@ select.form-control { cursor: pointer; }
   position: fixed;
   inset: 0;
   background: rgba(13,31,23,.5);
-  backdrop-filter: blur(4px);
+  backdrop-filter: none;
   z-index: 998;
   opacity: 0;
   pointer-events: none;
   transition: opacity .3s;
 }
 .nav-overlay.active { opacity: 1; pointer-events: all; }
-
-/* ── Responsive ── */
-@media (max-width: 768px) {
-  .section { padding: 64px 0; }
-  .container { padding: 0 16px; }
-}
-@media (max-width: 480px) {
-  .section { padding: 48px 0; }
-}
 
 /* ── Mobile Navigation ── */
 .nav-toggle {
@@ -382,7 +373,7 @@ select.form-control { cursor: pointer; }
   border-radius: var(--radius-sm);
   background: var(--surface-3);
   border: 1px solid var(--border);
-  z-index: 1001;
+  z-index: 1003;
 }
 .hamburger {
   display: flex;
@@ -416,9 +407,10 @@ select.form-control { cursor: pointer; }
     box-shadow: -8px 0 32px rgba(18,140,126,.18);
     transform: translateX(100%);
     transition: transform .3s cubic-bezier(.4,0,.2,1);
-    z-index: 999;                 /* above .nav-overlay (998) */
+    z-index: 1002;
     overflow-y: auto;
     visibility: hidden;
+    backdrop-filter: none;
   }
   .header-nav.open {
     transform: translateX(0);
@@ -443,4 +435,21 @@ select.form-control { cursor: pointer; }
     background: var(--green-pale);
     color: var(--green-deep);
   }
+
+  /* Hide floating widgets while mobile menu is open */
+  .nav-overlay.active ~ .wa-share-widget,
+  .nav-overlay.active ~ .ny-card-widget {
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+  }
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .section { padding: 64px 0; }
+  .container { padding: 0 16px; }
+}
+@media (max-width: 480px) {
+  .section { padding: 48px 0; }
 }

@@ -1,6 +1,6 @@
 /* ============================================
    WhatsApp Channel Widget
-   Top-right floating button → your channel
+   Floating "Join Channel" button below header
    ============================================ */
 
 const ChannelWidget = (() => {
@@ -14,7 +14,7 @@ const ChannelWidget = (() => {
     style.textContent = `
       .wa-channel-widget {
         position: fixed;
-        top: 18px;
+        top: var(--channel-top, 88px);
         right: 18px;
         z-index: 1000;
         display: inline-flex;
@@ -34,7 +34,8 @@ const ChannelWidget = (() => {
         cursor: pointer;
         transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
                     box-shadow 0.3s ease,
-                    padding 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+                    padding 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+                    top 0.25s ease;
         animation: waChannelIn 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
         overflow: hidden;
         white-space: nowrap;
@@ -116,7 +117,7 @@ const ChannelWidget = (() => {
 
       @media (max-width: 600px) {
         .wa-channel-widget {
-          top: 12px;
+          top: var(--channel-top, 72px);
           right: 12px;
           padding: 8px 12px 8px 8px;
           font-size: 12.5px;
@@ -130,11 +131,11 @@ const ChannelWidget = (() => {
           width: 18px;
           height: 18px;
         }
-        /* On very small screens, show icon only */
-        @media (max-width: 420px) {
-          .wa-channel-widget__text { display: none; }
-          .wa-channel-widget { padding: 8px; }
-        }
+      }
+
+      @media (max-width: 420px) {
+        .wa-channel-widget__text { display: none; }
+        .wa-channel-widget { padding: 8px; }
       }
     `;
     document.head.appendChild(style);
@@ -161,12 +162,25 @@ const ChannelWidget = (() => {
 </a>`;
   }
 
+  function positionBelowHeader() {
+    const header = document.getElementById('site-header');
+    const widget = document.getElementById('wa-channel-widget');
+    if (!header || !widget) return;
+    const h = header.getBoundingClientRect().height;
+    const gap = window.innerWidth <= 600 ? 12 : 14;
+    document.documentElement.style.setProperty('--channel-top', `${Math.round(h + gap)}px`);
+  }
+
   function mount(selector = 'body') {
     if (document.getElementById('wa-channel-widget')) return;
     injectStyles();
     const root = document.querySelector(selector);
     if (!root) return;
     root.insertAdjacentHTML('beforeend', render());
+
+    positionBelowHeader();
+    window.addEventListener('resize', positionBelowHeader);
+    window.addEventListener('scroll', positionBelowHeader, { passive: true });
   }
 
   return { mount };
